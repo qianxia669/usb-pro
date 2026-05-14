@@ -1,0 +1,13 @@
+# apktool intermediate build cache
+base_decoded/build/
+
+# scratch/intermediate dirs (kept locally during patching, not needed in repo)
+apks_extracted/
+arm64_extracted/
+signed/
+signed_all/
+all_apks_to_sign/
+apks_pack/
+
+# intermediate single APK before split-resigning (use output/base.apk instead)
+base_patched.apk

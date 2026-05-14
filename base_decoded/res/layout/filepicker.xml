@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:ellipsize="start" android:id="@id/pathTextView" android:paddingLeft="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" android:singleLine="true" android:layout_alignParentTop="true" />
+    <View android:id="@id/scroll_overlay" android:background="@color/transparent" android:clickable="true" android:layout_width="25.0dip" android:layout_height="fill_parent" android:layout_marginRight="15.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:translationZ="10.0dip" />
+    <ListView android:scrollbarStyle="outsideInset" android:textSize="18.0sp" android:id="@id/touchList" android:paddingLeft="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/pathTextView" android:fastScrollEnabled="true" />
+</RelativeLayout>

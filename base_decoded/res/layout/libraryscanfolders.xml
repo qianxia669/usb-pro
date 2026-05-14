@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceLarge" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="start" android:id="@id/titleTextView" android:paddingLeft="8.0dip" android:paddingTop="8.0dip" android:paddingBottom="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/AddFolders" android:singleLine="true" android:layout_alignParentTop="true" />
+    <ImageButton android:id="@id/addButton" android:background="?selectableItemBackgroundBorderless" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/button_add" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <TextView android:textSize="15.0sp" android:textColor="@color/white" android:id="@id/helpTextView" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/AddFolderHelpText" android:layout_below="@id/titleTextView" />
+    <ListView android:textSize="18.0sp" android:id="@id/touchList" android:layout_width="fill_parent" android:layout_height="wrap_content" android:drawSelectorOnTop="false" android:layout_above="@id/progressTextView" android:layout_below="@id/helpTextView" android:fastScrollEnabled="true" />
+    <TextView android:textColor="@color/white" android:id="@id/progressTextView" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" android:singleLine="true" android:layout_above="@id/progressBar" />
+    <ProgressBar android:id="@id/progressBar" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:indeterminate="false" android:layout_above="@id/okCancelLayout" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+    <LinearLayout android:id="@id/okCancelLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <Button android:id="@id/abortButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Abort" android:layout_weight="1.0" style="?android:buttonBarButtonStyle" />
+        <Button android:id="@id/rescanButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Rescan" android:layout_weight="1.0" style="?android:buttonBarButtonStyle" />
+        <Button android:id="@id/closeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Close" android:layout_weight="1.0" style="?android:buttonBarButtonStyle" />
+    </LinearLayout>
+</RelativeLayout>

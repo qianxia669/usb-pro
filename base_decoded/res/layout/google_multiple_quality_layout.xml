@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:id="@id/textView" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/WiFi" />
+        <RadioGroup android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@id/mqaButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HiResMQA" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/radioButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/TidalQualityLossless" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/radioButton2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/TidalQualityHigh" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/radioButton3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/TidalQualityLow" android:layout_weight="1.0" />
+        </RadioGroup>
+        <TextView android:id="@id/textView2" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/Cellular" />
+        <RadioGroup android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@id/radioButton7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Automatic" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/cellularMQA" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/HiResMQA" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/radioButton4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/TidalQualityLossless" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/radioButton5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/TidalQualityHigh" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/radioButton6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/TidalQualityLow" android:layout_weight="1.0" />
+        </RadioGroup>
+        <LinearLayout android:id="@id/linearLayout2" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/okButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/ok" android:layout_weight="1.0" />
+            <Button android:id="@id/cancelButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/cancel" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/uappRecentsParent" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:id="@id/recentlyAddedTracksInclude" layout="@layout/tracks_preview" />
+            <include android:id="@id/recentlyAddedAlbumsInclude" layout="@layout/albums_preview" />
+            <include android:id="@id/recentlyPlayedTracksInclude" layout="@layout/tracks_preview" />
+            <include android:id="@id/recentlyPlayedAlbumsInclude" layout="@layout/albums_preview" />
+            <include android:id="@id/mostPlayedTracksInclude" layout="@layout/tracks_preview" />
+            <include android:id="@id/mostPlayedAlbumsInclude" layout="@layout/albums_preview" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

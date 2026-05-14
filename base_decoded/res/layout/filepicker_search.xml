@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <HorizontalScrollView android:id="@id/chipgroupScroll" android:padding="8.0dip" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <com.google.android.material.chip.ChipGroup android:id="@id/chipgroup" android:layout_width="wrap_content" android:layout_height="wrap_content" app:singleLine="true">
+            <com.google.android.material.chip.Chip android:textColor="@android:color/black" android:id="@id/dsdChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DSD" app:chipBackgroundColor="@color/white" style="@style/Widget.MaterialComponents.Chip.Filter" />
+            <com.google.android.material.chip.Chip android:textColor="@android:color/black" android:id="@id/flacChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FLAC" app:chipBackgroundColor="@color/white" style="@style/Widget.MaterialComponents.Chip.Filter" />
+            <com.google.android.material.chip.Chip android:textColor="@android:color/black" android:id="@id/wavChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WAV" app:chipBackgroundColor="@color/white" style="@style/Widget.MaterialComponents.Chip.Filter" />
+            <com.google.android.material.chip.Chip android:textColor="@android:color/black" android:id="@id/mp3Chip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MP3" app:chipBackgroundColor="@color/white" style="@style/Widget.MaterialComponents.Chip.Filter" />
+            <com.google.android.material.chip.Chip android:textColor="@android:color/black" android:id="@id/oggChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OGG" app:chipBackgroundColor="@color/white" style="@style/Widget.MaterialComponents.Chip.Filter" />
+            <com.google.android.material.chip.Chip android:textColor="@android:color/black" android:id="@id/opusChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OPUS" app:chipBackgroundColor="@color/white" style="@style/Widget.MaterialComponents.Chip.Filter" />
+            <com.google.android.material.chip.Chip android:textColor="@android:color/black" android:id="@id/wvChip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WV" app:chipBackgroundColor="@color/white" style="@style/Widget.MaterialComponents.Chip.Filter" />
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+    <TextView android:textSize="14.0sp" android:ellipsize="start" android:id="@id/pathTextView" android:paddingLeft="8.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" android:singleLine="true" android:layout_below="@id/chipgroupScroll" />
+    <ListView android:textSize="18.0sp" android:id="@id/touchList" android:paddingLeft="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/pathTextView" />
+</RelativeLayout>

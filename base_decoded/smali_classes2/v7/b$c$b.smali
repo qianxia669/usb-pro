@@ -1,0 +1,44 @@
+.class final enum Lv7/b$c$b;
+.super Lv7/b$c;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lv7/b$c;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4010
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;I)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, p1, p2, v0}, Lv7/b$c;-><init>(Ljava/lang/String;ILv7/b$a;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+
+# virtual methods
+.method public b()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string v0, "application/json"
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

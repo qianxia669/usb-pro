@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/linearLayoutTop" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_alignParentTop="true">
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/copyButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/copy" android:layout_weight="1.0" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/pasteButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/paste" android:layout_weight="1.0" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+    </LinearLayout>
+    <ScrollView android:id="@id/scrollViewID" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true" android:layout_above="@id/linearLayout2" android:layout_below="@id/linearLayoutTop">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/titleLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/track_name" />
+            <EditText android:id="@id/titleEditText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:inputType="text" />
+            <TextView android:id="@id/albumLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Album" />
+            <EditText android:id="@id/albumEditText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:inputType="text" />
+            <TextView android:id="@id/artistLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Artist" />
+            <EditText android:id="@id/artistEditText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:inputType="text" />
+            <TextView android:id="@id/albumArtistLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/AlbumArtist" />
+            <EditText android:id="@id/albumArtistEditText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:inputType="text" />
+            <TextView android:id="@id/cpomposerLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Composer" />
+            <EditText android:id="@id/composerEditText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:inputType="text" />
+            <TextView android:id="@id/genreLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Genre" />
+            <EditText android:id="@id/genreEditText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:inputType="text" />
+            <TextView android:id="@id/trackNrLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/TrackNumber" />
+            <EditText android:id="@id/trackNrEditText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:inputType="number" />
+            <TextView android:id="@id/yearLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/Year" />
+            <EditText android:id="@id/yearEditText" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:inputType="number" />
+            <TextView android:id="@id/embeddedImageLabel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/EmbeddedImage" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/embeddedImageView" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginTop="5.0dip" android:scaleType="fitCenter" />
+                <androidx.appcompat.widget.AppCompatButton android:id="@id/setImageButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/SetImage" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+                <androidx.appcompat.widget.AppCompatButton android:layout_gravity="center_vertical" android:id="@id/deleteImageButton" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Delete" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:id="@id/linearLayout2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_alignParentBottom="true">
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/cancelButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_weight="1.0" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/closeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Save" android:layout_weight="1.0" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+    </LinearLayout>
+</RelativeLayout>

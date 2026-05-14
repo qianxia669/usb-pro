@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/text1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="5.0dip" />
+    <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/moreText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="5.0dip" android:text="@string/MoreAboutMQA" />
+    <androidx.appcompat.widget.AppCompatButton android:id="@id/onMQAWebsiteButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/OnMQAWebsite" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+    <androidx.appcompat.widget.AppCompatButton android:id="@id/onUAPPWebsiteButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/OnUAPPWebsite" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+    <LinearLayout android:id="@id/linearLayout2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/closeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Close" android:layout_weight="1.0" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/purchaseButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/purchase" android:layout_weight="1.0" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+    </LinearLayout>
+</LinearLayout>

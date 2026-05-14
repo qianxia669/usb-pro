@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip">
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/titleLine" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageButton android:layout_gravity="center" android:id="@id/infoButton" android:background="?selectableItemBackgroundBorderless" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:src="@null" android:contentDescription="@string/Info" />
+    </LinearLayout>
+    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <fastscroll.app.fastscrollalphabetindex.AlphabetIndexFastScrollRecyclerView android:scrollbarSize="20.0dip" android:scrollbarStyle="outsideInset" android:id="@id/alphabetView" android:paddingRight="30.0dip" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fadeScrollbars="false" />
+        <androidx.recyclerview.widget.RecyclerView android:scrollbarSize="20.0dip" android:scrollbarStyle="outsideInset" android:id="@id/listView" android:paddingRight="0.0dip" android:visibility="gone" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fadeScrollbars="false" app:fastScrollEnabled="true" app:fastScrollHorizontalThumbDrawable="@drawable/thumb_drawable" app:fastScrollHorizontalTrackDrawable="@drawable/line_drawable" app:fastScrollVerticalThumbDrawable="@drawable/thumb_drawable" app:fastScrollVerticalTrackDrawable="@drawable/line_drawable" xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@null" android:id="@id/action_shuffle_all" android:title="@string/shuffle_all" app:showAsAction="never" />
+    <item android:icon="@null" android:id="@id/action_shuffle_all_albums" android:title="@string/shuffle_all_albums" app:showAsAction="never" />
+    <item android:icon="@null" android:id="@id/action_play_all" android:title="@string/play_all" app:showAsAction="never" />
+    <item android:icon="@null" android:id="@id/action_scan_db" android:title="@string/Scan" app:showAsAction="never" />
+    <item android:icon="@null" android:id="@id/action_clear_db" android:title="@string/ClearDB" app:showAsAction="never" />
+</menu>

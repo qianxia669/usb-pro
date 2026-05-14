@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/textView" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/WiFi" />
+        <RadioGroup android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@id/master192ButtonWiFi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Quality27" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/master96ButtonWiFi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Quality7" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/cdButtonWiFi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Quality6" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/mp3ButtonWiFi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Quality5" android:layout_weight="1.0" />
+        </RadioGroup>
+        <TextView android:id="@id/textView2" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/Cellular" />
+        <RadioGroup android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@id/master192ButtonCellular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Quality27" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/master96ButtonCellular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Quality7" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/cdButtonCellular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Quality6" android:layout_weight="1.0" />
+            <RadioButton android:id="@id/mp3ButtonCellular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Quality5" android:layout_weight="1.0" />
+        </RadioGroup>
+        <LinearLayout android:id="@id/linearLayout2" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/okButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/ok" android:layout_weight="1.0" style="?android:buttonBarButtonStyle" />
+            <Button android:id="@id/cancelButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/cancel" android:layout_weight="1.0" style="?android:buttonBarButtonStyle" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

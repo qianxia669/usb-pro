@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/scrollView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:fadeScrollbars="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.cardview.widget.CardView android:id="@id/volume_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="106.0dip" android:layout_margin="8.0dip" android:layout_weight="1.0" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/volumeImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@null" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/volumeImageView">
+                        <RelativeLayout android:id="@id/seekbar_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="30.0sp" android:id="@id/minus" android:paddingLeft="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="-" android:layout_alignParentLeft="true" />
+                            <com.extreamsd.usbaudioplayershared.TopGfxView android:id="@id/topCanvas" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_toLeftOf="@id/plus" android:layout_toRightOf="@id/minus" android:layout_alignParentTop="true" android:layout_centerVertical="true" />
+                            <TextView android:textSize="30.0sp" android:id="@id/plus" android:paddingRight="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" android:layout_alignParentRight="true" />
+                        </RelativeLayout>
+                        <SeekBar android:id="@id/seekBar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:max="1000" android:minHeight="32.0dip" android:thumbTint="@color/white" />
+                        <TextView android:gravity="center_horizontal" android:id="@id/volume_label" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Software volume" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

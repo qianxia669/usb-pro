@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:measureAllChildren="true" android:overScrollMode="always"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/radioStationListView" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ImageView android:layout_gravity="bottom|center" android:id="@id/bgImageView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@drawable/shoutcast" android:scaleType="fitCenter" android:alpha="0.5" android:translationZ="-30.0dip" />
+</FrameLayout>

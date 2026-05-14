@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@null" android:id="@id/action_tidal_quality" android:title="@string/Quality" app:showAsAction="ifRoom" />
+    <item android:icon="@null" android:id="@id/action_tidal_account" android:title="@string/SwitchAccount" app:showAsAction="never" />
+</menu>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/nameLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/NameColon" />
+    <EditText android:id="@id/nameEditText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:ems="10" android:singleLine="true" />
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/addressLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/AddressURL" />
+    <EditText android:id="@id/addressEditText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="http://" android:ems="10" android:singleLine="true" android:selectAllOnFocus="true" android:inputType="textUri" />
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/imageLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ImageURL" />
+    <EditText android:id="@id/imageEditText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="http://" android:ems="10" android:singleLine="true" android:selectAllOnFocus="true" android:inputType="textUri" />
+    <LinearLayout android:id="@id/linearLayout2" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/okButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/ok" android:layout_weight="1.0" />
+        <Button android:id="@id/cancelButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/cancel" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

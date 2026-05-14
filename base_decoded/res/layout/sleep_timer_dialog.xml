@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/hoursTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Hours" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" />
+    <SeekBar android:id="@id/hoursSeekBar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:max="8" android:layout_below="@id/hoursTextView" android:layout_alignParentLeft="true" />
+    <TextView android:id="@id/minutesTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/Minutes" android:layout_below="@id/hoursSeekBar" android:layout_alignParentLeft="true" />
+    <SeekBar android:id="@id/minutesSeekBar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:max="59" android:progress="30" android:layout_below="@id/minutesTextView" android:layout_alignParentLeft="true" />
+    <TextView android:id="@id/timeUntilSleepTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/TimeUntilSleep" android:layout_below="@id/minutesSeekBar" android:layout_alignParentLeft="true" />
+    <CheckBox android:id="@id/FinishTrack" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/FinishTrack" android:layout_below="@id/timeUntilSleepTextView" />
+    <LinearLayout android:id="@id/linearLayout2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_below="@id/FinishTrack">
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/startButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Start" android:layout_weight="1.0" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+        <androidx.appcompat.widget.AppCompatButton android:id="@id/closeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Close" android:layout_weight="1.0" style="@style/Widget.AppCompat.Button.Borderless.Colored" />
+    </LinearLayout>
+</RelativeLayout>

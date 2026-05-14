@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/super_relative_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/bandTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" 1" />
+    <Switch android:id="@id/onOffSwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+    <androidx.appcompat.widget.AppCompatSpinner android:entries="@array/TBEQFilterTypeArray" android:id="@id/typeSpinner" android:paddingLeft="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <EditText android:textAppearance="?android:textAppearanceSmall" android:id="@id/editTextFreq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ems="5" android:layout_weight="2.0" android:inputType="number" />
+    <EditText android:textAppearance="?android:textAppearanceSmall" android:id="@id/editTextGain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ems="4" android:layout_weight="2.0" android:inputType="numberDecimal|numberSigned" />
+    <EditText android:textAppearance="?android:textAppearanceSmall" android:id="@id/editTextQ" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ems="4" android:layout_weight="2.0" android:inputType="numberDecimal" />
+</LinearLayout>

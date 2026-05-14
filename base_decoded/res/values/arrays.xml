@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="AndroidBufferSizeArray">
+        <item>2x</item>
+        <item>4x</item>
+        <item>6x</item>
+    </string-array>
+    <string-array name="AndroidBufferSizeValues">
+        <item>2</item>
+        <item>4</item>
+        <item>6</item>
+    </string-array>
+    <string-array name="AndroidDriverMethodArray">
+        <item>Original Android driver</item>
+        <item>HiRes Direct driver</item>
+    </string-array>
+    <string-array name="AndroidDriverValues">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+    <string-array name="AndroidSampleRateMethodArray">
+        <item>Fixed 44100Hz</item>
+        <item>Device native sample rate</item>
+        <item>Variable rate</item>
+    </string-array>
+    <string-array name="AndroidSampleRateMethodValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="BTSampleRateOptionArray">
+        <item>@string/UseWhatIsCurrentlyActive</item>
+        <item>Change sample rate according to source</item>
+        <item>Fixed 44100Hz</item>
+        <item>Fixed 48000Hz</item>
+        <item>Fixed 96000Hz</item>
+    </string-array>
+    <string-array name="BTSampleRateOptionValues">
+        <item>-1</item>
+        <item>1</item>
+        <item>44100</item>
+        <item>48000</item>
+        <item>96000</item>
+    </string-array>
+    <string-array name="BitPerfectArray">
+        <item>Off</item>
+        <item>On</item>
+        <item>When possible</item>
+    </string-array>
+    <string-array name="BitPerfectValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="BufferSizeArray">
+        <item>100 milliseconds</item>
+        <item>200 milliseconds</item>
+        <item>400 milliseconds</item>
+        <item>600 milliseconds</item>
+        <item>1024 frames</item>
+        <item>2048 frames</item>
+        <item>4096 frames</item>
+        <item>8192 frames</item>
+        <item>16384 frames</item>
+        <item>32768 frames</item>
+    </string-array>
+    <string-array name="BufferSizeArrayValues">
+        <item>-100</item>
+        <item>-200</item>
+        <item>-400</item>
+        <item>-600</item>
+        <item>1024</item>
+        <item>2048</item>
+        <item>4096</item>
+        <item>8192</item>
+        <item>16384</item>
+        <item>32768</item>
+    </string-array>
+    <string-array name="BusSpeedEstimationArray">
+        <item>Automatic</item>
+        <item>Full speed (USB 1.1)</item>
+        <item>High speed (USB 2.0)</item>
+    </string-array>
+    <string-array name="BusSpeedEstimationArrayValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="CastDSDRateArray">
+        <item>@string/Auto</item>
+        <item>@string/UPnPRendererSendDSDAsPCM</item>
+        <item>@string/UPnPRendererForceDSD</item>
+    </string-array>
+    <string-array name="CastDSDRateArrayValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="ColouredBackgroundArray">
+        <item>Coloured</item>
+        <item>Dark grey</item>
+        <item>Black</item>
+    </string-array>
+    <string-array name="ColouredBackgroundArrayValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="DSDModeArray">
+        <item>DSD to PCM conversion</item>
+        <item>DoP (DSD over PCM)</item>
+        <item>Native DSD</item>
+    </string-array>
+    <string-array name="DSDModeValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="DefaultGesturesValues">
+        <item>1</item>
+        <item>2</item>
+        <item>4</item>
+    </string-array>
+    <string-array name="DefaultHiresDriverFlagsValues">
+        <item>0x0</item>
+        <item>0x0</item>
+        <item>0x0</item>
+    </string-array>
+    <string-array name="FileSortingArray">
+        <item>Standard file compare</item>
+        <item>Compare first digit found (track numbering)</item>
+        <item>Compare first 3 digits found</item>
+    </string-array>
+    <string-array name="FileSortingArrayValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="GesturesArray">
+        <item>Tap (play/pause)</item>
+        <item>Swipe left/right (next/prev song)</item>
+        <item>Swipe up/down (next/prev album)</item>
+    </string-array>
+    <string-array name="GesturesArrayValues">
+        <item>1</item>
+        <item>2</item>
+        <item>4</item>
+    </string-array>
+    <string-array name="HTTPClientArray">
+        <item>HTTPUrlConnection</item>
+        <item>OkHTTP</item>
+        <item>FFMpeg</item>
+    </string-array>
+    <string-array name="HTTPClientArrayValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="HardwareVolumeCurveArray">
+        <item>Default</item>
+        <item>Curve 1</item>
+        <item>Curve 2</item>
+    </string-array>
+    <string-array name="HardwareVolumeCurveArrayValues">
+        <item>1.0</item>
+        <item>0.3333</item>
+        <item>0.6666</item>
+    </string-array>
+    <string-array name="HiResBufferSizeArray">
+        <item>200 milliseconds</item>
+        <item>400 milliseconds</item>
+        <item>600 milliseconds</item>
+        <item>32768 frames</item>
+        <item>65536 frames</item>
+        <item>131072 frames</item>
+    </string-array>
+    <string-array name="HiResBufferSizeArrayValues">
+        <item>-200</item>
+        <item>-400</item>
+        <item>-600</item>
+        <item>32768</item>
+        <item>65536</item>
+        <item>131072</item>
+    </string-array>
+    <string-array name="HiresDriverFlagsArray">
+        <item>Direct</item>
+        <item>Direct PCM</item>
+        <item>MQA (only on selected LG models)</item>
+    </string-array>
+    <string-array name="HiresDriverFlagsValues">
+        <item>0x1</item>
+        <item>0x2000</item>
+        <item>0x400000</item>
+    </string-array>
+    <string-array name="HiresDriverFormatArray">
+        <item>Auto</item>
+        <item>24-bit packed</item>
+        <item>8.24</item>
+        <item>16-bit</item>
+        <item>32-bit</item>
+        <item>32-bit float</item>
+    </string-array>
+    <string-array name="HiresDriverFormatValues">
+        <item>0</item>
+        <item>0x6</item>
+        <item>0x4</item>
+        <item>0x1</item>
+        <item>0x3</item>
+        <item>0x5</item>
+    </string-array>
+    <string-array name="LDACQualityArray">
+        <item>@string/UseWhatIsCurrentlyActive</item>
+        <item>@string/OptimizedAudioQuality</item>
+        <item>@string/BalancedBT</item>
+        <item>@string/OptimizedConnection</item>
+        <item>@string/BestEffort</item>
+    </string-array>
+    <string-array name="LDACQualityValues">
+        <item>-1</item>
+        <item>1000</item>
+        <item>1001</item>
+        <item>1002</item>
+        <item>1003</item>
+    </string-array>
+    <string-array name="LDACResolutionArray">
+        <item>@string/UseWhatIsCurrentlyActive</item>
+        <item>16</item>
+        <item>24</item>
+        <item>32</item>
+    </string-array>
+    <string-array name="LDACResolutionValues">
+        <item>-1</item>
+        <item>1</item>
+        <item>2</item>
+        <item>4</item>
+    </string-array>
+    <string-array name="LibraryTabsArray">
+        <item>@string/Recent</item>
+        <item>@string/favourites</item>
+        <item>@string/artists</item>
+        <item>@string/AlbumArtist</item>
+        <item>@string/albums</item>
+        <item>@string/playlists_menu</item>
+        <item>@string/tracks</item>
+        <item>@string/genres</item>
+        <item>@string/Composers</item>
+    </string-array>
+    <string-array name="LibraryTabsArrayValues">
+        <item>Recent</item>
+        <item>Favourites</item>
+        <item>Artists</item>
+        <item>Album artist</item>
+        <item>Albums</item>
+        <item>Playlists</item>
+        <item>Tracks</item>
+        <item>Genres</item>
+        <item>Composers</item>
+    </string-array>
+    <string-array name="LimitResolutionArray">
+        <item>16-bit</item>
+        <item>24-bit</item>
+        <item>32-bit</item>
+    </string-array>
+    <string-array name="LimitSampleRateArray">
+        <item>No limit</item>
+        <item>44.1kHz</item>
+        <item>48kHz</item>
+        <item>88.2kHz</item>
+        <item>96kHz</item>
+        <item>192kHz</item>
+        <item>384kHz</item>
+    </string-array>
+    <string-array name="LimitSampleRateArrayChromecast">
+        <item>44.1kHz</item>
+        <item>48kHz</item>
+        <item>88.2kHz</item>
+        <item>96kHz</item>
+        <item>176.4kHz</item>
+        <item>192kHz</item>
+    </string-array>
+    <string-array name="LimitSampleRateValues">
+        <item>0</item>
+        <item>44100</item>
+        <item>48000</item>
+        <item>88200</item>
+        <item>96000</item>
+        <item>192000</item>
+        <item>384000</item>
+    </string-array>
+    <string-array name="LogArray">
+        <item>No logging</item>
+        <item>Log to file</item>
+        <item>Log to debugger</item>
+    </string-array>
+    <string-array name="LogArrayValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="MetaDataEncodingArray">
+        <item>Latin1 / UTF8</item>
+        <item>Big5 (traditional Chinese)</item>
+        <item>Big5 (Hong Kong)</item>
+        <item>EUC-CN (simplified Chinese)</item>
+        <item>EUC-JP (Japanese)</item>
+        <item>EUC-KR (Korean)</item>
+        <item>Windows 1251 (Cyrillic)</item>
+        <item>Windows 1258 (Vietnamese)</item>
+        <item>Windows 1252 / ANSI</item>
+        <item>Windows 949 / Unified Hangul Code (Korean)</item>
+    </string-array>
+    <string-array name="MetaDataEncodingArrayValues">
+        <item></item>
+        <item>Big5</item>
+        <item>Big5-HKSCS</item>
+        <item>EUC-CN</item>
+        <item>EUC-JP</item>
+        <item>EUC-KR</item>
+        <item>windows-1251</item>
+        <item>windows-1258</item>
+        <item>windows-1252</item>
+        <item>windows-949</item>
+    </string-array>
+    <string-array name="NetworkChunkSizeArray">
+        <item>32 KB</item>
+        <item>64 KB</item>
+        <item>256 KB</item>
+    </string-array>
+    <string-array name="NetworkChunkSizeArrayValues">
+        <item>32</item>
+        <item>64</item>
+        <item>256</item>
+    </string-array>
+    <string-array name="NetworkTypes">
+        <item>FTP</item>
+        <item>@string/SambaV1</item>
+        <item>@string/SambaV2</item>
+        <item>@string/WebDAV</item>
+    </string-array>
+    <string-array name="NrOfColumnsInGridArray">
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <string-array name="OrientationArray">
+        <item>Follow Android settings</item>
+        <item>Force portrait</item>
+        <item>Force landscape</item>
+    </string-array>
+    <string-array name="OrientationArrayValues">
+        <item>13</item>
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="PanelItemsArray">
+        <item>@string/Folders</item>
+        <item>@string/Network</item>
+        <item>@string/Shoutcast</item>
+        <item>@string/UPnPDLNA</item>
+        <item>@string/Qobuz</item>
+        <item>@string/Tidal</item>
+        <item>@string/Dropbox</item>
+        <item>@string/OtherRadioStations</item>
+        <item>@string/playlists_menu</item>
+    </string-array>
+    <string-array name="PanelItemsArrayValues">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>6</item>
+        <item>7</item>
+        <item>11</item>
+        <item>8</item>
+        <item>9</item>
+    </string-array>
+    <string-array name="PlaySilenceOnStartArray">
+        <item>None</item>
+        <item>100 milliseconds</item>
+        <item>200 milliseconds</item>
+        <item>300 milliseconds</item>
+        <item>400 milliseconds</item>
+        <item>500 milliseconds</item>
+        <item>1000 milliseconds</item>
+        <item>1500 milliseconds</item>
+        <item>2500 milliseconds</item>
+    </string-array>
+    <string-array name="PlaySilenceOnStartArrayValues">
+        <item>0</item>
+        <item>100</item>
+        <item>200</item>
+        <item>300</item>
+        <item>400</item>
+        <item>500</item>
+        <item>1000</item>
+        <item>1500</item>
+        <item>2500</item>
+    </string-array>
+    <string-array name="PreferredBTCodecArray">
+        <item>Use what is currently active</item>
+        <item>SBC</item>
+        <item>AAC</item>
+        <item>aPTX</item>
+        <item>aPTX HD</item>
+        <item>LDAC</item>
+        <item>LC3</item>
+        <item>SSC</item>
+    </string-array>
+    <string-array name="PreferredBTCodecValues">
+        <item>-1</item>
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+    </string-array>
+    <string-array name="ReplayGainArray">
+        <item>No replay gain</item>
+        <item>Track replay gain</item>
+        <item>Album replay gain</item>
+    </string-array>
+    <string-array name="ReplayGainArrayValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="SharedElementAnimationArray">
+        <item>On</item>
+        <item>Only for Library</item>
+        <item>Off</item>
+    </string-array>
+    <string-array name="SharedElementAnimationArrayValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="ShuffleBehaviorArray">
+        <item>Add the new tracks to the queue in regular order.</item>
+        <item>Add the new tracks to the queue and shuffle the entire queue.</item>
+    </string-array>
+    <string-array name="ShuffleBehaviorArrayValues">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+    <string-array name="TBEQFilterTypeArray">
+        <item>Low cut</item>
+        <item>Low shelf</item>
+        <item>Digital bell</item>
+        <item>Analog bell</item>
+        <item>High shelf</item>
+        <item>High cut</item>
+        <item>Low cut+gain</item>
+        <item>High cut+gain</item>
+        <item>Bandpass+gain</item>
+        <item>Notch+gain</item>
+        <item>Low shelf 2</item>
+        <item>Digital bell 2</item>
+        <item>High shelf 2</item>
+        <item>Low cut 1</item>
+        <item>High cut 1</item>
+    </string-array>
+    <string-array name="UPnPControlClientModeArray">
+        <item>UAPP stream (processing in the app including MQA decoding but no native DSD possible)</item>
+        <item>File serving (files/streams are served as they are without any processing)</item>
+    </string-array>
+    <string-array name="UPnPControlClientModeArrayValues">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+    <string-array name="UpsampleArray">
+        <item>Off</item>
+        <item>On</item>
+        <item>On, use integer multiple of sample rate</item>
+    </string-array>
+    <string-array name="UpsampleValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="VolumeArray">
+        <item>None</item>
+        <item>Software volume control</item>
+        <item>Hardware volume control (if available)</item>
+    </string-array>
+    <string-array name="VolumeArrayValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="VolumeStepsArray">
+        <item>20</item>
+        <item>40</item>
+        <item>50</item>
+        <item>100</item>
+        <item>250</item>
+    </string-array>
+    <string-array name="channel_mode_options">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="codec_options">
+        <item>SBC</item>
+        <item>AAC</item>
+        <item>aptX</item>
+        <item>aptX HD</item>
+        <item>LDAC</item>
+        <item>LC3</item>
+        <item>SSC</item>
+    </string-array>
+    <string-array name="codec_specific_options">
+        <item>0</item>
+        <item>1000</item>
+        <item>1001</item>
+        <item>1002</item>
+        <item>1003</item>
+    </string-array>
+    <string-array name="resolution_options">
+        <item>0</item>
+        <item>16</item>
+        <item>24</item>
+        <item>32</item>
+    </string-array>
+    <string-array name="sample_rate_options">
+        <item>0</item>
+        <item>44100</item>
+        <item>48000</item>
+        <item>88200</item>
+        <item>96000</item>
+    </string-array>
+</resources>

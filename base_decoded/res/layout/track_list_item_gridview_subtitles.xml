@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/icon" android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@drawable/art720" android:scaleType="centerCrop" android:adjustViewBounds="true" app:shapeAppearanceOverlay="@style/roundedImageView" />
+    <ImageView android:layout_gravity="bottom|center|right" android:id="@id/mqaLogoView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:scaleType="fitXY" android:layout_alignRight="@id/icon" android:layout_alignBottom="@id/icon" />
+    <ImageView android:id="@id/checkboxIcon" android:paddingLeft="8.0dip" android:paddingTop="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:scaleType="centerInside" android:minWidth="40.0dip" android:minHeight="40.0dip" android:layout_alignTop="@id/icon" android:layout_alignBottom="@id/icon" android:contentDescription="CheckBox" />
+    <RelativeLayout android:paddingTop="5.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/icon">
+        <LinearLayout android:orientation="vertical" android:id="@id/textLinearLayout" android:padding="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/popup_menu" android:layout_alignParentLeft="true">
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:ellipsize="marquee" android:id="@id/line1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:ellipsize="end" android:id="@id/line2" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scrollHorizontally="true" android:singleLine="true" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:ellipsize="end" android:id="@id/line3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scrollHorizontally="true" android:singleLine="true" />
+        </LinearLayout>
+        <ImageView android:id="@id/hiresAudioImageView" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@null" android:scaleType="fitXY" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/popup_menu" android:paddingRight="0.0dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_more_menu" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

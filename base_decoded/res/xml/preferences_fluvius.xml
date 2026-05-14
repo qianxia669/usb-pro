@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen android:title="@string/System" android:key="System">
+        <CheckBoxPreference android:title="@string/AutoStartOnUSBDACAttachment" android:key="AutoStartOnUSBDACAttachment" android:summary="@string/AutoStartOnUSBDACAttachmentSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/PauseOnNotification" android:key="PauseOnNotification" android:summary="@string/PauseOnNotificationSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/PauseOnAudioFocusLoss" android:key="PauseOnAudioFocusLoss" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/CloseUSBAudioWhenTemporarilyLeavingTheApp" android:key="CloseUSBAudioWhenTemporarilyLeavingTheApp" android:summary="@string/CloseUSBAudioWhenTemporarilyLeavingTheAppSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/StopOnTaskRemoved" android:key="StopOnTaskRemoved" android:summary="@string/StopOnTaskRemovedSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/ShowReleaseNotes" android:key="ShowReleaseNotes" android:summary="@string/ShowReleaseNotesSummary" android:defaultValue="true" />
+        <ListPreference android:entries="@array/LogArray" android:title="@string/Logging" android:key="LogMethod" android:summary="@string/LoggingSummary" android:defaultValue="0" android:dialogTitle="@string/Logging" android:entryValues="@array/LogArrayValues" />
+        <CheckBoxPreference android:title="@string/DenseNetworkLogging" android:key="DenseNetworkLogging" android:summary="@string/DenseNetworkLoggingSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/DenseDatabaseLogging" android:key="DenseDatabaseLogging" android:summary="@string/DenseDatabaseLoggingSummary" android:defaultValue="false" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/Network" android:key="Network">
+        <com.extreamsd.usbaudioplayershared.SeekBarPreference android:max="25" android:text=" seconds" android:title="@string/NetworkBufferSize" android:key="NetworkBufferSize" android:summary="@string/NetworkBufferSizeSummary" android:defaultValue="10" android:dialogMessage="" />
+        <ListPreference android:entries="@array/NetworkChunkSizeArray" android:title="@string/NetworkChunkSize" android:key="NetworkChunkSize" android:summary="@string/NetworkChunkSizeSummary" android:defaultValue="64" android:dialogTitle="@string/NetworkChunkSize" android:entryValues="@array/NetworkChunkSizeArrayValues" />
+        <ListPreference android:entries="@array/HTTPClientArray" android:title="@string/HTTPClient" android:key="HTTPClient" android:summary="@string/HTTPClientSummary" android:defaultValue="2" android:dialogTitle="@string/HTTPClient" android:entryValues="@array/HTTPClientArrayValues" />
+        <CheckBoxPreference android:title="@string/QuickStart" android:key="QuickStart" android:summary="@string/QuickStartSummary" android:defaultValue="true" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/USBAudioSettings">
+        <ListPreference android:entries="@array/UpsampleArray" android:title="@string/UpSample" android:key="UpSample2" android:summary="@string/UpSampleSummary" android:defaultValue="0" android:dialogTitle="@string/UpSample" android:entryValues="@array/UpsampleValues" />
+        <ListPreference android:entries="@array/BitPerfectArray" android:title="@string/BitPerfect" android:key="BitPerfect2" android:summary="@string/BitPerfectSummary" android:defaultValue="0" android:dialogTitle="@string/BitPerfect" android:entryValues="@array/BitPerfectValues" />
+        <ListPreference android:entries="@array/DSDModeArray" android:title="@string/DSDMode" android:key="DSDMode" android:summary="@string/DSDModeSummary" android:defaultValue="1" android:dialogTitle="@string/DSDMode" android:entryValues="@array/DSDModeValues" />
+        <CheckBoxPreference android:title="@string/HQDSDConversion" android:key="HQDSDConversion" android:summary="@string/HQDSDConversionSummary" android:defaultValue="false" />
+        <ListPreference android:entries="@array/LimitSampleRateArray" android:title="@string/LimitSampleRate" android:key="LimitSampleRate" android:summary="@string/LimitSampleRateSummary" android:defaultValue="0" android:dialogTitle="@string/LimitSampleRate" android:entryValues="@array/LimitSampleRateValues" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/UserInterface">
+        <CheckBoxPreference android:title="@string/AlbumArtOnTop" android:key="ForceAlbumArtOnTopOfCSF" android:summary="@string/AlbumArtOnTopSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/ShowAlphabetIndexer" android:key="ShowAlphabetIndexer" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/ScreenAlwaysOn" android:key="ScreenAlwaysOn" android:summary="@string/ScreenAlwaysOnSummary" android:defaultValue="false" />
+        <ListPreference android:entries="@array/SharedElementAnimationArray" android:title="@string/SharedElementAnimation" android:key="SharedElementAnimation" android:summary="@string/SharedElementAnimationSummary" android:defaultValue="1" android:entryValues="@array/SharedElementAnimationArrayValues" />
+        <com.extreamsd.usbaudioplayershared.SeekBarPreference android:max="900" android:text=" msec" android:title="@string/SharedElementAnimationTime" android:key="SharedElementAnimationTime" android:summary="@string/SharedElementAnimationTimeSummary" android:defaultValue="300" android:dialogMessage="" />
+        <CheckBoxPreference android:title="@string/AskConvertToUAPPPlaylist" android:key="AskConvertToUAPPPlaylist" android:summary="@string/AskConvertToUAPPPlaylistSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/AskToExit" android:key="AskToExit" android:summary="@string/AskToExitSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/AutoDisableShuffle" android:key="AutoDisableShuffle" android:summary="@string/AutoDisableShuffleSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/BackButtonSkipsCurrentSongQueue" android:key="BackButtonSkipsCurrentSongQueue" android:defaultValue="true" />
+        <ListPreference android:entries="@array/ColouredBackgroundArray" android:title="@string/ColouredBackground" android:key="ColouredBackground2" android:defaultValue="0" android:entryValues="@array/ColouredBackgroundArrayValues" />
+        <ListPreference android:entries="@array/FileSortingArray" android:title="@string/FileSorting" android:key="FileSorting" android:summary="@string/FileSortingSummary" android:defaultValue="0" android:entryValues="@array/FileSortingArrayValues" />
+        <CheckBoxPreference android:title="Force English" android:key="ForceEnglish" android:summary="Requires a restart of the app." android:defaultValue="false" />
+        <ListPreference android:entries="@array/MetaDataEncodingArray" android:title="@string/MetaDataEncoding" android:key="MetaDataEncoding" android:summary="@string/MetaDataEncodingSummary" android:defaultValue="" android:entryValues="@array/MetaDataEncodingArrayValues" />
+        <CheckBoxPreference android:title="@string/IncludeFiles" android:key="IncludeFiles" android:summary="@string/IncludeFilesSummary" android:defaultValue="true" />
+        <MultiSelectListPreference android:entries="@array/PanelItemsArray" android:title="@string/PanelItems" android:key="PanelItems4" android:summary="@string/PanelItemsSummary" android:defaultValue="@array/PanelItemsArrayValues" android:dialogTitle="@string/PanelItems" android:entryValues="@array/PanelItemsArrayValues" />
+        <CheckBoxPreference android:title="@string/AlwaysPreferEmbeddedArt" android:key="AlwaysPreferEmbeddedArt" android:summary="@string/AlwaysPreferEmbeddedArtSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/RoundedCorners" android:key="RoundedCorners" android:summary="@string/RoundedCornersSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/LockscreenArt" android:key="LockscreenArt" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/ScrollTitleText" android:key="ScrollTitleText" android:summary="@string/ScrollTitleTextSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/ShowShuffleAndRepeat" android:key="ShuffleAndRepeat" android:summary="@string/ShowShuffleAndRepeatSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/ShowTrackNumbers" android:key="ShowTrackNumbers" android:summary="@string/ShowTrackNumbersSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/ShowAlbumYear" android:key="ShowAlbumYear" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/QueueAlbum" android:key="QueueAlbum" android:summary="@string/QueueAlbumSummary" android:defaultValue="true" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/Playback">
+        <CheckBoxPreference android:title="@string/NextAlbumOnEndQueue" android:key="NextAlbumOnEndQueue" android:summary="@string/NextAlbumOnEndQueueSummary" android:defaultValue="false" />
+        <ListPreference android:entries="@array/ShuffleBehaviorArray" android:title="@string/ShuffleAndAddToQueueBehavior" android:key="ShuffleAndAddToQueueBehavior" android:defaultValue="0" android:entryValues="@array/ShuffleBehaviorArrayValues" />
+        <CheckBoxPreference android:title="@string/StopWhenQueueEndsAndShuffle" android:key="StopWhenQueueEndsAndShuffle" android:summary="@string/StopWhenQueueEndsAndShuffleSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/StopAfterSongEnds" android:key="StopAfterSongEnds" android:summary="@string/StopAfterSongEndsSummary" android:defaultValue="false" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/Database" android:key="Database">
+        <CheckBoxPreference android:title="@string/AutoScanOnStart" android:key="AutoScanOnStart" android:summary="@string/AutoScanOnStartSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/AddAlbumArtistsToArtists" android:key="AddAlbumArtistsToArtists" android:summary="@string/AddAlbumArtistsToArtistsSummary" android:defaultValue="true" />
+        <MultiSelectListPreference android:entries="@array/LibraryTabsArray" android:title="@string/LibraryTabs" android:key="LibraryTabs" android:summary="@string/LibraryTabsSummary" android:defaultValue="@array/LibraryTabsArray" android:dialogTitle="@string/LibraryTabs" android:entryValues="@array/LibraryTabsArray" />
+        <CheckBoxPreference android:title="@string/ShowAndroidDBPlaylists" android:key="ShowAndroidDBPlaylists" android:summary="@string/ShowAndroidDBPlaylistsSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/UseAndroidDBArt" android:key="UseAndroidDBArt" android:summary="@string/UseAndroidDBArtSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/IgnoreMP4" android:key="IgnoreMP4" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/IgnorePathNames" android:key="IgnorePathNames" android:summary="@string/IgnorePathNamesSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/GroupMultiDisc" android:key="GroupMultiDisc" android:summary="@string/GroupMultiDiscSummary2" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/IgnoreTheInArtistSort" android:key="IgnoreTheInArtistSort" android:defaultValue="false" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/Volume">
+        <ListPreference android:entries="@array/VolumeArray" android:title="@string/VolumeControl" android:key="VolumeControl" android:summary="@string/VolumeControlSummary" android:defaultValue="2" android:entryValues="@array/VolumeArrayValues" />
+        <CheckBoxPreference android:title="@string/StereoVolumeSlider" android:key="StereoVolume" android:summary="@string/StereoVolumeSliderSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/FadeOutVolumeControl" android:key="FadeOutVolumeControl" android:summary="@string/FadeOutVolumeControlSummary" android:defaultValue="true" />
+        <ListPreference android:entries="@array/VolumeStepsArray" android:title="@string/VolumeSteps" android:key="VolumeSteps" android:summary="@string/VolumeStepsSummary" android:defaultValue="20" android:entryValues="@array/VolumeStepsArray" />
+        <ListPreference android:entries="@array/ReplayGainArray" android:title="@string/ReplayGain" android:key="ReplayGain" android:summary="@string/ReplayGainSummary" android:defaultValue="0" android:entryValues="@array/ReplayGainArrayValues" />
+        <com.extreamsd.usbaudioplayershared.SeekBarPreference android:max="12" android:text=" dB" android:title="@string/ReplayGainOffset" android:key="ReplayGainOffset" android:summary="@string/ReplayGainOffsetSummary" android:defaultValue="0" android:dialogMessage="" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/LastFM">
+        <CheckBoxPreference android:title="@string/UseLastFM" android:key="UseLastFM" android:summary="@string/UseLastFMSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/LastFMWiFiOnly" android:key="LastFMWiFiOnly" android:summary="@string/LastFMWiFiOnlySummary" android:defaultValue="true" />
+        <EditTextPreference android:title="@string/LastFMLogin" android:key="LastFMLogin" android:summary="@string/LastFMLoginSummary" android:defaultValue="" />
+        <EditTextPreference android:title="@string/LastFMPassword" android:key="LastFMPassword" android:summary="@string/LastFMPasswordSummary" android:defaultValue="" android:inputType="textPassword" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/Tweaks" android:key="TweaksScreen">
+        <CheckBoxPreference android:title="@string/UseUSB" android:key="UseUSB" android:summary="@string/UseUSBSummary" android:defaultValue="true" />
+        <CheckBoxPreference android:title="@string/Force1PPT" android:key="Force1PPT" android:summary="@string/Force1PPTSummary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/USBTweak2" android:key="Tweak2" android:summary="@string/USBTweak2Summary" android:defaultValue="false" />
+        <CheckBoxPreference android:title="@string/USBTweak3" android:key="Tweak3" android:summary="@string/USBTweak3Summary" android:defaultValue="false" />
+        <ListPreference android:entries="@array/BufferSizeArray" android:title="@string/BufferSize" android:key="BufferSize" android:summary="@string/BufferSizeSummary" android:defaultValue="-200" android:dialogTitle="@string/BufferSize" android:entryValues="@array/BufferSizeArrayValues" />
+        <ListPreference android:entries="@array/BusSpeedEstimationArray" android:title="@string/BusSpeedEstimation" android:key="BusSpeedEstimation" android:summary="@string/BusSpeedEstimationSummary" android:defaultValue="0" android:dialogTitle="@string/BusSpeedEstimation" android:entryValues="@array/BusSpeedEstimationArrayValues" />
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@string/UPnPRenderer" android:key="UPnPRenderer">
+        <CheckBoxPreference android:title="@string/AutoStartUPnPServer" android:key="AutoStartUPnPServer" android:summary="@string/AutoStartUPnPServerSummary" android:defaultValue="false" />
+        <EditTextPreference android:title="@string/UPnPRendererServiceName" android:key="UAPPRendererServiceName" android:summary="@string/UPnPRendererServiceNameSummary" android:defaultValue="UAPP Renderer" />
+        <EditTextPreference android:title="@string/UPnPServerServiceName" android:key="UAPPServerServiceName" android:summary="@string/UPnPServerServiceNameSummary" android:defaultValue="UAPP Server" />
+    </PreferenceScreen>
+</PreferenceScreen>

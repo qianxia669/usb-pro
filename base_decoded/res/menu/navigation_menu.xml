@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/group_sources">
+        <item android:icon="@null" android:id="@id/action_database" android:title="@string/Database" />
+        <item android:icon="@null" android:id="@id/action_folders" android:title="@string/Folders" />
+        <item android:icon="@null" android:id="@id/action_network" android:title="@string/Network" />
+        <item android:icon="@null" android:id="@id/action_shoutcast" android:title="@string/Shoutcast" />
+        <item android:icon="@null" android:id="@id/action_upnp" android:title="@string/UPnPDLNA" />
+        <item android:icon="@null" android:id="@id/action_qobuz" android:title="@string/Qobuz" />
+        <item android:icon="@null" android:id="@id/action_tidal" android:title="@string/Tidal2" />
+        <item android:icon="@drawable/dropbox_logo" android:id="@id/action_dropbox" android:title="@string/Dropbox" />
+        <item android:icon="@null" android:id="@id/action_other_radio_stations" android:title="@string/OtherRadioStations" />
+        <item android:icon="@null" android:id="@id/action_playlists" android:title="@string/playlists_menu" />
+    </group>
+    <group android:id="@id/group_misc">
+        <item android:icon="@null" android:id="@id/action_clear_queue" android:title="@string/ClearQueue" />
+        <item android:icon="@null" android:id="@id/action_mqa_decoder" android:title="@string/MQADecoder" />
+        <item android:icon="@null" android:id="@id/action_start_upnp_renderer" android:title="@string/StartUPnPRenderer" />
+        <item android:icon="@null" android:id="@id/action_cast" android:title="@string/Cast" />
+        <item android:icon="@null" android:id="@id/action_sleep_timer" android:title="@string/SleepTimer" />
+    </group>
+    <group android:id="@id/group_settings">
+        <item android:icon="@null" android:id="@id/action_settings" android:title="@string/Settings" />
+        <item android:icon="@null" android:id="@id/network_analyzer" android:title="@string/NetworkAnalyzer" />
+        <item android:icon="@null" android:id="@id/action_send_log" android:title="@string/SendLogToDevelopers" />
+        <item android:icon="@null" android:id="@id/action_about" android:title="@string/About" />
+        <item android:icon="@null" android:id="@id/action_exit" android:title="@string/Exit" />
+    </group>
+</menu>

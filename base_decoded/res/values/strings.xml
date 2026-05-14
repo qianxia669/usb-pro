@@ -1,0 +1,1295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Abort">Abort</string>
+    <string name="About">About</string>
+    <string name="Account">Account</string>
+    <string name="ActLikePlayStore">"The following apps act like the Play Store services and need to be removed, otherwise the app will not start!
+
+"</string>
+    <string name="Add">Add</string>
+    <string name="AddAlbumArtistsToArtists">Display album artists in Artists</string>
+    <string name="AddAlbumArtistsToArtistsSummary">Displays the album artists in the Artists section, next to the regular artists.</string>
+    <string name="AddFolderHelpText">"Add folders to the library by pressing the 'plus' button."</string>
+    <string name="AddFolderUsingSAF">Add folder using Storage Access Framework</string>
+    <string name="AddFolders">Add Folders</string>
+    <string name="AddToLibrary">Add to Library</string>
+    <string name="AddToQobuzFavorites">Add to Qobuz favourites</string>
+    <string name="AddToQobuzPlayList">Add to Qobuz playlist</string>
+    <string name="AddToQueue">Add to queue</string>
+    <string name="AddToTidalFavorites">Add to TIDAL favourites</string>
+    <string name="AddToTidalPlayList">Add to TIDAL playlist</string>
+    <string name="AddWithDuplicates">Add with duplicate items</string>
+    <string name="AddWithoutDuplicates">Add without duplicate items</string>
+    <string name="Added">Added!</string>
+    <string name="AddingFolders">Adding folders...</string>
+    <string name="AddingTracks">Addings tracks...</string>
+    <string name="AddingTracksInBg">Adding tracks in the background...</string>
+    <string name="AddressURL">Address (URL):</string>
+    <string name="Advanced">Advanced</string>
+    <string name="Album">Album</string>
+    <string name="AlbumArtBrightness">Album art brightness</string>
+    <string name="AlbumArtBrightnessSummary">Sets the brightness of the album art in the Current Track display</string>
+    <string name="AlbumArtOnTop">Album art on top</string>
+    <string name="AlbumArtOnTopSummary">"Display album art on top in the Current Track display in landscape mode. Tablets and TV's only."</string>
+    <string name="AlbumArtist">Album artist</string>
+    <string name="AlbumArtists">Album Artists</string>
+    <string name="AllGenres">All Genres</string>
+    <string name="AllRates">All bit rates</string>
+    <string name="AllowAppToChangeBTProperties">Allow the app to change BT properties</string>
+    <string name="AllowAppToChangeBTPropertiesSummary">Usually only works on Android 9 and higher. When disabled, none of these settings will have effect.</string>
+    <string name="AlreadyOwnThisItem">You already own this item!</string>
+    <string name="AlreadySelected">Already selected!</string>
+    <string name="AltSettingZeroAfterStop">Free USB bandwidth after playback</string>
+    <string name="AltSettingZeroAfterStopSummary">"May help if you are seeing 'Failure changing alt setting to 0' messages."</string>
+    <string name="AlwaysDontWarn">"Yes, don't warn me again"</string>
+    <string name="AlwaysPreferEmbeddedArt">Prefer embedded art</string>
+    <string name="AlwaysPreferEmbeddedArtSummary">Displays embedded art of the first track as album art instead of an image found in the folder.</string>
+    <string name="Amount">Amount</string>
+    <string name="AnalyzingTracks">Analyzing tracks… (%1$d tracks/minute)</string>
+    <string name="Android">Android</string>
+    <string name="Android11RecordAudio">"Since apps using the USB host API for audio devices theoretically can record audio, Google requires these apps to have the 'Record audio' permission since Android 11 (even if the USB audio device cannot record). You can either acknowledge the permission every time you use the USB DAC or give permission for every session. In any case, this app will not record any audio. Press OK to display the permission dialog."</string>
+    <string name="Android11Warning">"For apps targeting Android 11 and higher, file access has several restrictions. Furthermore, when the app is uninstalled or its data is cleared, presets and playlists will be deleted as well, unless you enable the option 'Keep app data' at uninstall."</string>
+    <string name="Android11Warning2">Since you are updating from an existing installation however, this change will not affect you until you either uninstall and reinstall the app or clear its data. We therefore advise you not to perform these actions unless absolutely necessary (for instance when installing on a new device).</string>
+    <string name="Android11Warning3">Options have been added to export and import EQ presets and playlists.</string>
+    <string name="Android12VolumeFix">Android 12+ volume fix</string>
+    <string name="Android12VolumeFixSummary">Enable when the volume buttons on your Android do not work when using a USB DAC with the screen off and you are running Android 12 or higher.</string>
+    <string name="AndroidAndLinuxDidNotFindAnyDevice">"Android did not find any devices and Linux didn't either.
+This probably means that your device does not support USB host mode or you do not have the specially required USB OTG cable."</string>
+    <string name="AndroidAudio">Android audio</string>
+    <string name="AndroidBufferSize">Android buffer size</string>
+    <string name="AndroidBufferSizeFactor">Android buffer size factor</string>
+    <string name="AndroidBufferSizeSummary">The buffer size used when playing through Android is the minimum buffer size of the system multiplied by the chosen factor</string>
+    <string name="AndroidDBWillBeRemoved">This item may be removed in a future version.</string>
+    <string name="AndroidDidNotFindAnyDevice">"Android did not find any devices, but Linux did!
+This means that your cable is OK and your device probably supports USB host mode, so you should try rebooting with the USB cable and DAC attached."</string>
+    <string name="AndroidDriver">Internal audio driver</string>
+    <string name="AndroidDriverSummary">"'HiRes Direct driver' attempts to use the internal HiFi DAC found in some Android devices."</string>
+    <string name="AndroidSampleRateMethod">Android sample rate</string>
+    <string name="AndroidSampleRateMethodSummary">Defines what sample rate to use when playing through the Android audio system. It influences where and when sample rate conversion takes place.</string>
+    <string name="Apply">Apply</string>
+    <string name="ApplyBTMessage">"Applying these changes will override the options in the Bluetooth Audio Settings of the app in this session unless the button below to use the app's settings is pressed."</string>
+    <string name="AreYouSureExit">Are you sure you want to exit?</string>
+    <string name="AreYouSureRevokeAccess">Are you sure you want to revoke access to Dropbox?</string>
+    <string name="Artist">Artist</string>
+    <string name="ArtistAndYear">Artist and year</string>
+    <string name="ArtistRadio">Artist Radio...</string>
+    <string name="AskConvertToUAPPPlaylist">Ask to convert to UAPP playlist</string>
+    <string name="AskConvertToUAPPPlaylistSummary">Ask to convert a M3U playlist to a UAPP playlist, which will display tracks much faster.</string>
+    <string name="AskIgnoreBatteryOptimisation">"The app recently stopped playing from a network source due to a timeout error. We advise to exclude the app from battery optimisation in the Android settings app. Options for this can be found either under Battery (Device care), App power management and/or under Apps, USB Audio Player PRO, Battery. Make sure it reads 'Not optimized' under 'Optimise battery usage'."</string>
+    <string name="AskPermissionForFolderAccess">Accessing external storage requires your permission. In the next screen, please tap on the button on the top-left and select your SD card. Then press the Select button at the bottom right and perform the action again.</string>
+    <string name="AskToExit">Ask to exit</string>
+    <string name="AskToExitSummary">When enabled, will ask if you are sure that you want to exit when pressing the back button from the main screen.</string>
+    <string name="AudioPropertiesScan">Meta data (album, artist, etc.) has now been determined for all tracks and this dialog can now be closed while the app scans in the background for properties like sample rate and embedded album art that could not be fetched from the Android media database. Since this process is a lot slower for apps targeting Android 11 and higher, you can now use the Library, but information like MQA and HiRes logos are not visible until this background scan has completed. You can change this behavior in the Library settings.</string>
+    <string name="AuthorisationError">Authorisation error</string>
+    <string name="Auto">According to supported formats</string>
+    <string name="AutoDeleteOnStart">Auto delete on start-up</string>
+    <string name="AutoDeleteOnStartSummary">When enabled, non-existing tracks will be removed from the database automatically on start-up. When using USB storage, it might be best to disable this option.</string>
+    <string name="AutoDisableShuffle">Auto disable shuffle</string>
+    <string name="AutoDisableShuffleSummary">When selecting a track (from an album, playlist, etc.), the shuffle button will be automatically disabled.</string>
+    <string name="AutoGain">Auto gain</string>
+    <string name="AutoPlayTIDAL">Auto play TIDAL</string>
+    <string name="AutoPlayTIDALSummary">Similar tracks will play after the last track in the queue ends.</string>
+    <string name="AutoScanOnStart">Auto scan on start-up</string>
+    <string name="AutoScanOnStartSummary">When enabled, new tracks will be added to the database automatically on start-up</string>
+    <string name="AutoStartOnUSBDACAttachment">Auto start on USB DAC attachment</string>
+    <string name="AutoStartOnUSBDACAttachmentSummary">When disabled, the app will immediately exit (flashing the screen) when a USB DAC is attached after Android automatically starts the app.</string>
+    <string name="AutoStartUPnPServer">Auto-start UPnP renderer</string>
+    <string name="AutoStartUPnPServerSummary">Starts the UPnP renderer automatically when the app starts.</string>
+    <string name="Automatic">Automatic</string>
+    <string name="AvailableDiskSpace">Available disk space</string>
+    <string name="BTAPIWarning">Please note that setting Bluetooth codec properties is not guaranteed to work since it does not use an official Android API.</string>
+    <string name="BTSampleRateIntegerDivision">Sample rate integer division</string>
+    <string name="BTSampleRateIntegerDivisionSummary">"When the source's sample rate is higher than what is available, the best matching BT sample rate is chosen (e.g. 176400->88200 instead of 96000)"</string>
+    <string name="BTSampleRateOption">BT sample rate</string>
+    <string name="BTSampleRateOptionSummary">Switch the sample rate of the Bluetooth codec according to the source sample rate or a fixed rate</string>
+    <string name="BTTestEnvironment">Bluetooth test environment</string>
+    <string name="BackButtonSkipsCurrentSongQueue">Back button skips Current track and Queue displays</string>
+    <string name="BackgroundRestrictionWarning">"The background restriction is turned on for this app. We advise to turn on 'Allow background activity' in the Android app battery settings for USB Audio Player PRO, otherwise it will abruptly stop after a short time of running in the background."</string>
+    <string name="Balance">Balance</string>
+    <string name="BalancedBT">Balanced (quality/connection)</string>
+    <string name="BestEffort">Best effort</string>
+    <string name="Bio">Biography</string>
+    <string name="BitPerfect">Bit perfect mode</string>
+    <string name="BitPerfect2">Bit-perfect</string>
+    <string name="BitPerfectEnabled">Bit-perfect enabled</string>
+    <string name="BitPerfectRecommendation">"It is recommended to set the 'Volume control' option in the settings to 'Hardware volume control' or control the volume on your DAC (if possible)."</string>
+    <string name="BitPerfectSummary">"When enabled, no processing (EQ, software volume, etc.) is performed and audio is passed unchanged. 'When possible' plays bit perfect when the DAC supports the sample rate of the file."</string>
+    <string name="BitPerfectTurnedOn">Software volume is deactivated. Volume may be much louder!</string>
+    <string name="BitPerfectUPnPInfo">"When enabled:
+ * DSF/DFF: file serving if renderer accepts these formats and 'Force sending DSD as PCM' is not enabled
+ * MQA: serve MQA decoded audio unless MQA decoder is not purchased or the UPnP renderer is a MQA decoder
+ * SACD ISO: serve decoded audio converted to PCM
+ * Other: file serving, unless the sample rate is higher than the max sample rate
+
+When disabled:
+All audio is processed by the app first, that is EQ etc. can be applied. Please note that there can be a significant delay between changes to the EQ etc. because of buffering on the renderer.
+
+When the audio is going through the app, UPnP (stream) is displayed."</string>
+    <string name="BluetoothAudio">Bluetooth audio</string>
+    <string name="BufferSize">Buffer size</string>
+    <string name="BufferSizeSummary">If you experience glitching, try higher values.</string>
+    <string name="Buffering">Buffering...</string>
+    <string name="BusSpeedEstimation">USB device speed (Android 7+)</string>
+    <string name="BusSpeedEstimationSummary">The USB device speed often cannot be determined since Android 7. Choose full or high if automatic gives a stuttering sound. A restart of the app is required.</string>
+    <string name="BuyFeaturePack">Buy the Feature Pack</string>
+    <string name="BuyFeaturePackSummary">"Buy the Feature Pack to unlock the 'Speak track information' feature and much more."</string>
+    <string name="BuyNow">Buy now</string>
+    <string name="BypassSystemEQAndDolbyForSamsung">Bypass system EQ and Dolby</string>
+    <string name="BypassSystemEQAndDolbyForSamsungSummary">Will cause pauses when switching apps, but offers better quality.</string>
+    <string name="Cache">Cache</string>
+    <string name="CacheAlbumArt">Cache album art</string>
+    <string name="CacheAlbumArtSummary">Caches album art to speed up album art display. A rescan is necessary after enabling it.</string>
+    <string name="CanOnlyMoveWithOriginalSortOrder">Can only move when displaying the original sort order.</string>
+    <string name="Canceled">Canceled</string>
+    <string name="CannotControlSoftwareVolumeForDSD">Cannot control software volume for DSD</string>
+    <string name="CannotDisplayVolumeForDSD">Cannot display volume for DSD</string>
+    <string name="CannotResampleInBitPerfectMode">Cannot resample in bit perfect mode!</string>
+    <string name="CarDatabaseEmpty">Library is empty! Please scan for music tracks in the app first.</string>
+    <string name="CarLicenseFailed">Playback failed: license could not be verified! See the instructions in the app for more information.</string>
+    <string name="Cast">Cast</string>
+    <string name="CastRequiresWiFi">Cast requires WiFi!</string>
+    <string name="CastVolume">Cast volume</string>
+    <string name="CaughtErrorKind">An error of the following kind was caught</string>
+    <string name="Cellular">Cellular</string>
+    <string name="ChangedBTCodec">Changed Bluetooth codec properties...</string>
+    <string name="ChangedHttpToSmb">Changed the network address to smb, http should not be used!</string>
+    <string name="CheckForChanges">Check for changes in %1$s? This can take considerable time.</string>
+    <string name="CheckIfSeekActionIsAvailable">Check if Seek action is available</string>
+    <string name="CheckIfSeekActionIsAvailableSummary">Checks if the Seek action is available on the UPnP renderer.</string>
+    <string name="CheckUSBDACForMQA">Check if the USB DAC features MQA</string>
+    <string name="CheckUSBDACForMQASummary">Some non-MQA DACs cannot handle the USB commands needed to query if a USB DAC features MQA and cause disconnects or other issues. Disable this only if you experience this on non-Pixel devices.</string>
+    <string name="ClearDB">Clear database</string>
+    <string name="ClearDBAreYouSure">Are you sure you want to clear all databases?</string>
+    <string name="ClearLogFile">Clear the log file</string>
+    <string name="ClearQueue">Clear the queue</string>
+    <string name="ClearQueueAfterCurrent">Clear queue after current track</string>
+    <string name="ClearSongCache">Clear song cache</string>
+    <string name="ClearTheQueue">Clear the queue?</string>
+    <string name="Close">Close</string>
+    <string name="CloseUSBAudioWhenTemporarilyLeavingTheApp">Release USB audio driver on Home</string>
+    <string name="CloseUSBAudioWhenTemporarilyLeavingTheAppSummary">"Can allow other apps to play through the USB DAC when you temporarily leave the app without selecting Exit or the back button. Depends on the Android device's implementation whether this works."</string>
+    <string name="ColouredBackground">Background colour</string>
+    <string name="Compilations">Compilations</string>
+    <string name="Composer">Composer</string>
+    <string name="Composers">Composers</string>
+    <string name="ConnectionGSFailed">Connection to Google Services failed! Some in-app purchases may be unavailable! Please restart the Play Store app.</string>
+    <string name="Consent">I consent</string>
+    <string name="Contact">Email the developers</string>
+    <string name="ContactSupport">Contact support</string>
+    <string name="ContinueOnError">The program will try to continue nevertheless</string>
+    <string name="ConverToUAPPPlaylist">Save as UAPP playlist for faster access next time?</string>
+    <string name="CopyingFiles">Copying files…</string>
+    <string name="CrashReport">Crash report</string>
+    <string name="CreatingAlbumArtCache">Creating album art cache...</string>
+    <string name="CriticalBugIdentified">"A critical bug was identified in the version of the app you are currently running. You must update the app from the Play Store to continue using the app. We apologize for the inconvenience!  "</string>
+    <string name="CrossFeed">Crossfeed</string>
+    <string name="CueReferenceNotFound">The audio file that the cue file is referencing was not found!</string>
+    <string name="CurrentCacheSize">Current cache size</string>
+    <string name="CustomMixesForYou">Custom Mixes For You</string>
+    <string name="DACInfo">A USB audio DAC is an external device connected by a USB cable that can provide high quality audio. USB Audio Player PRO can utilize these DACs, but it is not required. You can perfectly enjoy the app without it! For more information, see https://www.extreamsd.com/index.php/technology/usb-audio-driver</string>
+    <string name="DBEmpty">"The database is empty: please select one or more folders to build the database from. The 'Music' folder is preselected if present.
+
+Use the Back button to go a directory up."</string>
+    <string name="DBNotReady">The database is not ready yet. Please wait!</string>
+    <string name="DSD">DSD</string>
+    <string name="DSDLGAndroid10">"DoP playback stopped working on LG's with Android 10 or higher. DSD will be converted to PCM. The LG Music player also converts to PCM and plays at 88200Hz. We will update the app when LG makes DoP playback possible again."</string>
+    <string name="DSDMode">DSD mode</string>
+    <string name="DSDModeSummary">Select how to play a DSD file according to the capabilities of your USB DAC. Note that not all DACs support DoP or native DSD.</string>
+    <string name="DataWasntReceivedInTimeRetrying">Audio data was not received in time. Retrying!</string>
+    <string name="Database">Library</string>
+    <string name="DateDown">Date ↓</string>
+    <string name="DateUp">Date ↑</string>
+    <string name="DeepScanMQA">Deep scan</string>
+    <string name="DeepScanMQASummary">Performs a thorough scan on each track to determine if the file is MQA when filling the Library. When disabled, it will use the encoder meta data string only.</string>
+    <string name="Delete">Delete</string>
+    <string name="DeletePreset">Delete preset</string>
+    <string name="DeleteQueue">On the previous run, the app seems to have crashed during loading of the play queue. Delete the queue?</string>
+    <string name="DeleteSearchHistory">Delete search history</string>
+    <string name="DemoLimitation">Demo limitation</string>
+    <string name="DenseDatabaseLogging">Dense database logging</string>
+    <string name="DenseDatabaseLoggingSummary">Logs additional information when populating the Library.</string>
+    <string name="DenseNetworkLogging">Dense network logging</string>
+    <string name="DenseNetworkLoggingSummary">Logs additional information when streaming from network.</string>
+    <string name="Deny">Deny</string>
+    <string name="Descending">Descending</string>
+    <string name="DigestAuthentication">Digest authentication</string>
+    <string name="DisconnectWhileRunning">Disconnecting a USB audio device while the app is running is not recommended! Please always use the Back button to exit the app before detaching your DAC. You should now restart the app.</string>
+    <string name="DiscoveryNewAlbums">Discovery: albums</string>
+    <string name="DiscoveryNewTracks">Discovery: tracks</string>
+    <string name="DisplayBTChange">Display codec property change message</string>
+    <string name="DisplayCurrentTrackAfterTrackSelection">Open Current Track display after selecting a track</string>
+    <string name="DisplayEstimatedMQARendererSampleRate">Display sample rate of a MQA renderer</string>
+    <string name="DisplayEstimatedMQARendererSampleRateSummary">This is an estimate of the sample rate used when connected to a USB DAC featuring a MQA renderer.</string>
+    <string name="DisplayMoreAlbumsByArtist">Show More albums by artist</string>
+    <string name="DisplayMoreAlbumsByArtistSummary">"Show 'More albums by artist' section in the album display."</string>
+    <string name="DoNotShowThisAgain">"Don't show this again"</string>
+    <string name="DontKnowDAC">"I don't know what a USB DAC is"</string>
+    <string name="Download">Download</string>
+    <string name="DriverMethodChanged">"You have changed the 'Internal audio driver' setting manually. However, your device does not have a known configuration for a HiRes direct audio path and it may not even have a HiRes DAC. Although the app may display 'Direct', there is no guarantee that the app will play in HiRes direct mode. Contact support at support@extreamsd.com if you have questions about whether your DAC features a HiRes DAC and how to get it supported."</string>
+    <string name="Dropbox">Dropbox</string>
+    <string name="DropboxLoginInstructions">Please select your Dropbox account and give the appropriate permissions. Note that the app only requests read-only access.</string>
+    <string name="DuplicatesFound">One or more duplicates found!</string>
+    <string name="Duration">Duration</string>
+    <string name="EPSingles">EP &amp; Singles</string>
+    <string name="EQ">EQ</string>
+    <string name="Edit">Edit</string>
+    <string name="EmailAddressColon">Email address:</string>
+    <string name="EmailAudioPolicy">Email audio config file</string>
+    <string name="EmbeddedImage">Embedded image</string>
+    <string name="EmptyUserName">Using an empty user name will usually not work with SMB. Please try using guest as user name.</string>
+    <string name="EnableBluetoothTestEnvironment">Enable test environment</string>
+    <string name="EnableBluetoothTestEnvironmentSummary">When enabled, tapping on the BT section in the FX screen opens a screen where you can change the BT properties dynamically.</string>
+    <string name="EnableUSBHWButtons">Enable USB hardware buttons</string>
+    <string name="EnableUSBHWButtonsSummary">Enables USB HID, which can enable hardware buttons (like next/previous song and volume)on your DAC. Changing this setting requires a restart of the app and a reconnect of your DAC.</string>
+    <string name="Enjoy5Years">We see that you have received at least 5 years of free updates!</string>
+    <string name="EnterValue">Enter value</string>
+    <string name="Error">Error</string>
+    <string name="ErrorDecoding">Error decoding!</string>
+    <string name="ErrorDeletingFile">Error deleting file!</string>
+    <string name="ErrorDuringPlayback">Error occurred during playback!</string>
+    <string name="ErrorInitializingUSB">Error initializing USB system!</string>
+    <string name="ErrorRetrievingPassword">Error retrieving password!</string>
+    <string name="ErrorSeekFailed">Error: seek failed!</string>
+    <string name="ExceededUPnPTrialLimit">Maximum number of tracks played over UPnP in trial mode!</string>
+    <string name="Exit">Exit</string>
+    <string name="ExitAndReturnToSettingsToSetBTPrefs">The available codecs have not been queried yet. Exit and return to this settings screen to select the preferred codec etc. Please note that setting Bluetooth properties is not guaranteed to work since it does not use an official Android API.</string>
+    <string name="Experimental">This feature is experimental and may not be fully working yet!</string>
+    <string name="Export">Export</string>
+    <string name="ExportM3U">Export as M3U</string>
+    <string name="ExportPlaylists">Export playlists</string>
+    <string name="ExportPresets">Export presets</string>
+    <string name="ExportRadioStations">Export radio stations</string>
+    <string name="ExportSettings">Export settings</string>
+    <string name="ExportSettingsSummary">Saves most user settings to a file for backup or importing on another device.</string>
+    <string name="ExportedPlaylists">%1$d playlist(s) exported!</string>
+    <string name="ExportedPresets">%1$d preset(s) exported!</string>
+    <string name="ExternalSD">SD card</string>
+    <string name="ExternalSDWithNr">SD card %1$d</string>
+    <string name="ExternalStorageFound">External storage detected: please press the sd card icon at the top right to access it and select the folder(s) you wish to scan.</string>
+    <string name="FadeOutVolumeControl">Fade out volume dialog</string>
+    <string name="FadeOutVolumeControlSummary">Disable if you want to keep the volume dialog from closing automatically.</string>
+    <string name="FailedToCopy">Failed to copy some files!</string>
+    <string name="FailedToInitializeUSBDevice">Failed to initialize USB device</string>
+    <string name="FailedToInitializeUSBDevice2b">Please make sure to connect your USB audio device before starting the app. If it still fails to detect your device, chances are that your Android device and/or audio device are incompatible or your DAC does not get enough power. Please go to https://www.extreamsd.com/index.php/technology/usb-audio-driver for more information.</string>
+    <string name="FailedToOpenCastDevice">Failed to connect to Cast target!</string>
+    <string name="FailedToOpenUSBDevice">Failed to open USB device!</string>
+    <string name="FailedToOpenUSBDevicePermission">"Failed to open USB device. Please go into the Android Settings app, select Privacy and check if the global 'Microphone access' permission is enabled."</string>
+    <string name="FailedToQueueASongForPlayback">Failed to queue a song for playback!</string>
+    <string name="FailedToSave">Failed to save!</string>
+    <string name="FailedToValidateLicense">"Failed to validate license!
+
+
+ This may be because of a network error. Please make sure you are connected to the Internet and start USB Audio Player PRO again to retry."</string>
+    <string name="FailedToValidateLicense2">"Failed to validate the license
+
+
+ This may be because of a network error. Please make sure you are connected to the Internet and start USB Audio Player PRO again to retry."</string>
+    <string name="Failure">Failure</string>
+    <string name="FatalError">Unfortunately this is a fatal error and the application will exit</string>
+    <string name="FavouriteAlbums">Favourite albums</string>
+    <string name="FavouriteArtists">Favourite artists</string>
+    <string name="FavouriteTracks">Favourite tracks</string>
+    <string name="FeaturePack">Feature Pack</string>
+    <string name="FeaturePackExplanation">"After 10 years of providing free updates it is time to introduce our first in-app purchase for new features:
+
+* UPnP control client (cast tracks to UPnP renderers either as files or 'processed' by UAPP, for example with MQA decoding)
+* Stream from Dropbox
+* Add tracks from a UPnP file server and Dropbox to the Library
+* Speak track information
+
+more features will be added to this pack in future."</string>
+    <string name="FeaturePackExplanation2">We think it is fair that users who recently purchased the app pay less than users who have been using the app for years. Unfortunately, the app cannot always determine when you made the purchase, so we leave it up to you to make the honest choice.</string>
+    <string name="FeaturePackExplanationTrial">"After 10 years of providing free updates it is time to introduce our first in-app purchase for new features:
+
+* UPnP control client (cast tracks to UPnP renderers either as files or 'processed' by UAPP, for example with MQA decoding)
+* Stream from Dropbox
+* Add tracks from a UPnP file server and Dropbox to the Library
+* Speak track information
+
+more features will be added to this pack in future. In-app purchases cannot be done in the trial version and are only available in the full version. The UPnP control client functionality can be tested in the trial version with a fixed 48kHz sample rate."</string>
+    <string name="FeaturePackLimitUPnP">Without purchase, a maximum of 10 tracks can be played using UPnP and the sample rate will be forced to 48kHz.</string>
+    <string name="FeaturedPlayLists">Featured playlists</string>
+    <string name="Feedback">Email feedback about this USB audio device</string>
+    <string name="File">File</string>
+    <string name="FileSorting">File sorting</string>
+    <string name="FileSortingSummary">Determines the way files are sorted in Folders when no unique track numbers are found</string>
+    <string name="Filter">Filter</string>
+    <string name="FilterBitRate">Filter bit rate</string>
+    <string name="FindApps">"You can find the offending app(s) in Android settings, in the Apps section. Contact support if you need further assistance.
+"</string>
+    <string name="FinishTrack">Finish track</string>
+    <string name="Fix">Fix</string>
+    <string name="FolderIsEmpty">Folder is empty!</string>
+    <string name="Folders">Folders</string>
+    <string name="FoldersScopedNotAllFiles">"Apps targeting Android 11 and higher can only display media files that are 'known' to Android when not using the 'Storage Access Framework'. This means that if you browse to internal or SD storage without the option 'Add folder using Storage Access Framework', not all file formats like .iso, .cue or .wv will be displayed and folder album art can not always be read."</string>
+    <string name="FollowedByArtist">Followed by Artist</string>
+    <string name="Force16bit">Force 16-bit</string>
+    <string name="Force16bitSummary">Some processors are not fast enough to handle higher than 16-bit streams. Try this option if you are experiencing glitching or erroneous playback.</string>
+    <string name="Force16bitSummaryAndroid">Solves a problem with heavy noise for some Samsung devices on Nougat when playing through headphones.</string>
+    <string name="Force1PPT">Force 1 packet per transfer</string>
+    <string name="Force1PPTSummary">Only enable this when you hear sound interruptions, even with large buffer sizes.</string>
+    <string name="ForceHiResSyncMode">Sync mode</string>
+    <string name="ForceHiResSyncModeSummary">Only set when your device requires it (iBasso)</string>
+    <string name="ForceNonScopedStorage">Force non-scoped storage</string>
+    <string name="ForceNonScopedStorageSummary">Will use legacy file access when populating the Library and therefore will not find all files!</string>
+    <string name="ForceUsePollingInterval">Force polling interval</string>
+    <string name="ForceUsePollingIntervalSummary">Do not touch unless requested!</string>
+    <string name="ForceVolmeSync">Force volume sync</string>
+    <string name="ForceVolmeSyncSummary">ONLY enable if changing volume using a USB DAC causes an extreme loud signal in one channel and (near) silence in the other. DAC re-attachment required.</string>
+    <string name="FxUITooSmall">The screen size of this device might be too small to use the controls comfortably. Please try in landscape.</string>
+    <string name="Gain">Gain</string>
+    <string name="GatheringAlbums">Gathering albums...</string>
+    <string name="GatheringTracks">Gathering tracks...</string>
+    <string name="Genre">Genre</string>
+    <string name="Gestures">Gestures</string>
+    <string name="GesturesSummary">"Gestures in the 'Current track' display"</string>
+    <string name="GoToArtist">Go to artist</string>
+    <string name="GoToFolder">Go to folder</string>
+    <string name="GoogleCacheWasNotUpdated">The Google in-app purchase cache was probably not updated yet. Please go into the Android settings, Apps, Google Play Service, Manage storage and clear all data. Then start the app again. If you still get this message, please email support@extreamsd.com</string>
+    <string name="GoogleDrive">Google Drive</string>
+    <string name="GoogleDriveLoginInstructions">Please select your Google account and give the appropriate permissions. Note that the app only requests read-only access.</string>
+    <string name="GroupMultiDisc">Group multidisc albums</string>
+    <string name="GroupMultiDiscSummary2">"EXPERIMENTAL: Group multidisc albums with title ending in ', Disc ' into one. You need to clear and rescan the database."</string>
+    <string name="HQDSDConversion">High quality DSD conversion</string>
+    <string name="HQDSDConversionSummary">"Disable when DSD to PCM conversion causes stuttering. Only has effect when the DSD mode is set to 'DSD to PCM conversion'. Reselect the song after changing this option."</string>
+    <string name="HTTPClient">HTTP client</string>
+    <string name="HTTPClientSummary">"HTTP client used for streaming Shoutcast and 'Other radio stations'"</string>
+    <string name="HardwareVolume">Hardware Volume</string>
+    <string name="HardwareVolumeControl">Hardware volume control</string>
+    <string name="HardwareVolumeCurve">Hardware volume curve</string>
+    <string name="HardwareVolumeShort">Hardware Vol</string>
+    <string name="HeadPhonesType">Headphones type:</string>
+    <string name="Help">Help</string>
+    <string name="HiResAudio">Internal HiRes audio</string>
+    <string name="HiResDriverFlagsChanged">The optimal HiRes driver options for your device are known and used if you leave all the options blank/unselected. Changing the options will likely stop the audio from playing through the HiRes direct audio path and can lead to noise, lower quality and even crashes. We advise to clear all the options and leave them untouched!</string>
+    <string name="HiResDriverFormatChanged">"The optimal HiRes driver format for your device is known and used if you leave it at 'Auto'. Changing the format will likely stop the audio from playing through the HiRes direct audio path and can lead to noise, lower quality and even crashes. We advise to put back the format to 'Auto' and leave it untouched!"</string>
+    <string name="HiResInfo">The internal HiRes DAC of your device has been detected and will be used when you play without a USB DAC!</string>
+    <string name="HiResLogo">HiRes logo</string>
+    <string name="HiResLogoSummary">Displays the HiRes logo when a track is ast least 24-bit or its sample rate higher than 48kHz</string>
+    <string name="HiResMQA">HiRes lossless</string>
+    <string name="HiResOrUSBAudio">HiRes driver or USB audio</string>
+    <string name="HideNotificationBar">Hide notification bar</string>
+    <string name="HideNotificationBarSummary">Needs a restart of the app</string>
+    <string name="Hint">Hint</string>
+    <string name="HiresDriverFlags">HiRes driver flags</string>
+    <string name="HiresDriverFlagsSummary">"Do not touch unless requested! Changing any of these flags (except for MQA on certain LG's) will likely give low quality!"</string>
+    <string name="HiresDriverFormat">HiRes driver audio format</string>
+    <string name="HiresDriverFormatSummary">Do not touch unless requested! Changing any of these flags can cause extremely loud playback!</string>
+    <string name="Hours">Hours</string>
+    <string name="HuaweiTrial">"Welcome
+
+
+Thank you for trying out USB Audio Player PRO! We hope you enjoy using it.
+
+ There are some limitations in this trial:
+
+* The app will play a couple of seconds of silence regularly
+ * The app will exit after 20 minutes
+ * The app will expire completely after several days
+
+ If you like the app, please unlock the full version by pressing the 'Unlock full version' button"</string>
+    <string name="IAPActivated">In-app purchase was activated!</string>
+    <string name="IAgree">I agree</string>
+    <string name="Ignore">Ignore</string>
+    <string name="IgnoreMP4">Ignore MP4</string>
+    <string name="IgnorePathNames">Ignore path</string>
+    <string name="IgnorePathNamesSummary">When enabled, tracks that are in different folders but have the same album name and album artist ID are placed into the same album</string>
+    <string name="IgnoreTheInArtistSort">"Ignore 'The' in artist sort"</string>
+    <string name="ImagePermission">"To obtain album art from image files, the app needs the 'photos and videos' permission. The app will however restrict to opening album art in the selected music folders."</string>
+    <string name="ImageURL">Image (URL):</string>
+    <string name="ImportPlaylists">Import playlists</string>
+    <string name="ImportPresets">Import presets</string>
+    <string name="ImportRadioStations">Import radio stations</string>
+    <string name="ImportSettings">Import settings</string>
+    <string name="ImportSettingsSummary">Loads user settings from a backup file. Please restart afterwards.</string>
+    <string name="Important">Important</string>
+    <string name="ImportedPlaylists">%1$d playlist(s) imported!</string>
+    <string name="ImportedPresets">%1$d preset(s) imported!</string>
+    <string name="InAppPurchase">In-app purchase</string>
+    <string name="IncludeFiles">Only list known file extensions</string>
+    <string name="IncludeFilesSummary">When enabled, the Local folder and Network file browsers only show files with a known extension, such as .wav or .mp3</string>
+    <string name="Info">Info</string>
+    <string name="InfoText">"Copyright © by eXtream Software Development
+
+This app allows you to playback high-end audio using class-compliant USB audio DAC's/interfaces or using internal HiRes audio chips found on some Android devices!
+
+Please check out https://www.extreamsd.com/index.php/technology/usb-audio-driver and https://www.extreamsd.com/index.php/hires-audio-driver for more information and our compatibility list.
+
+"</string>
+    <string name="InfoTextEchoBox">"Copyright © by eXtream Software Development in collaboration with Echobox Audio
+
+"</string>
+    <string name="InfoTextResonessenceLabs">"Copyright © by eXtream Software Development in collaboration with Infigo Audio
+
+"</string>
+    <string name="InfoTextVoxx">"Copyright © by eXtream Software Development in collaboration with Voxx Audio
+
+"</string>
+    <string name="InformAboutBTDirect">"Audio may benefit from enabling 'Use with the HiRes Direct driver' in the app's Bluetooth audio settings."</string>
+    <string name="InstalledBySwitchToNewDevice">The app cannot run after having been transferred from another device. Please uninstall the app and re-install it from the Play Store.</string>
+    <string name="InternalStorage">Internal storage</string>
+    <string name="ItemWasRefunded">"There was an error performing the in-app purchase. Please contact support by pressing the 'Send Email' button."</string>
+    <string name="LDACQuality">LDAC quality</string>
+    <string name="LDACResolution">LDAC resolution</string>
+    <string name="LastFM">Last.FM</string>
+    <string name="LastFMLogin">User name</string>
+    <string name="LastFMLoginSummary">Your Last.fm user name (not email address!)</string>
+    <string name="LastFMPassword">Password</string>
+    <string name="LastFMPasswordSummary">Your Last.fm password</string>
+    <string name="LastFMWiFiOnly">Only when on WiFi</string>
+    <string name="LastFMWiFiOnlySummary">Only sends information to Last.fm when connected to WiFi</string>
+    <string name="LastTimeCrash">Unfortunately, the app experienced an unexpected exit on the previous use. We would appreciate it if you could send us the bug report and explain in as much detail as possible what happened prior to the crash.</string>
+    <string name="LibraryFolders">Library folders</string>
+    <string name="LibraryTabs">Library tabs</string>
+    <string name="LibraryTabsSummary">Select the tabs that you want to display. Requires reselecting the Library section.</string>
+    <string name="LimitCastTo48kHz">Limit Chromecast to 48kHz</string>
+    <string name="LimitCastTo48kHzSummary">Some Chromecast models do not support 96kHz. Use this option when no sound comes out when playing audio over 48kHz.</string>
+    <string name="LimitSampleRate">Limit sample rate</string>
+    <string name="LimitSampleRateSummary">Sets the maximum sample rate used for the USB DAC.</string>
+    <string name="Local">Local</string>
+    <string name="LockscreenArt">Show album art on the lock screen</string>
+    <string name="Logging">Logging</string>
+    <string name="LoggingSummary">For debugging purposes only. Only change this when you are asked to by our development team.</string>
+    <string name="LoginTidalFacebook">Login to TIDAL with web browser</string>
+    <string name="LongTapForMultiSelection">Long-tap a track to start multi-selection</string>
+    <string name="LoweringQuality">Lowering audio quality because the network speed is too low.</string>
+    <string name="M3UStoredAt">The M3U file is stored at %1$s</string>
+    <string name="MQAAlbums">MQA and HiRes Albums</string>
+    <string name="MQADecoder">MQA playback</string>
+    <string name="MQADecodingRequires">MQA playback requires:</string>
+    <string name="MQADecodingRequiresBitPerfect">MQA Playback requires bit-perfect audio which is not possible using the original Android audio driver. Either the HiRes Direct driver or a USB DAC needs to be used.</string>
+    <string name="MQAFlagIsNotSet">MQA HiRes flag set</string>
+    <string name="MQAIAPExplanation">This app includes MQA technology, which enables you to play back MQA audio delivering the sound of the original master recording.</string>
+    <string name="MQAPassthrough">MQA passthrough</string>
+    <string name="MQAPassthroughSummary">"When enabled, the app's MQA decoder will not be used when a USB DAC features a MQA decoder. Requires reconnecting the USB DAC after change."</string>
+    <string name="MQAPlayLists">MQA and HiRes Playlists</string>
+    <string name="MadePurchaseWhen">You purchased the app:</string>
+    <string name="MalformedURL">Malformed URL. Please check that it starts with smb://</string>
+    <string name="Manual">Manual</string>
+    <string name="MaxCacheSize">Max cache size</string>
+    <string name="MaxResolution">Max. resolution</string>
+    <string name="MaxSampleRate">Max. sample rate</string>
+    <string name="MaximizeAlbumArt">Maximize album art</string>
+    <string name="MaximizeAlbumArtSummary">Requires a restart. Decreases font size and spacing to have the largest possible album art display in the Current Track display for small phones.</string>
+    <string name="MetaDataEncoding">Meta data encoding</string>
+    <string name="MetaDataEncodingSummary">Choose the encoding of the meta data texts if you have tracks with a different encoding than Latin1 or UTF8.</string>
+    <string name="MetaEditDisclaimer">"Disclaimer
+
+Warning! Editing meta data causes the original file to be modified and is at your own risk. We accept no responsibility and shall not be held liable in case the file should become unreadable or otherwise undesirably altered."</string>
+    <string name="Minutes">Minutes</string>
+    <string name="Mono">Mono</string>
+    <string name="MoreAboutMQA">More about MQA:</string>
+    <string name="MoreAlbumsBy">More Albums By %1$s</string>
+    <string name="MostPlayedAlbums">Most played albums</string>
+    <string name="MostPlayedTracks">Most played tracks</string>
+    <string name="MusicLibrary">Music library</string>
+    <string name="MyImportedMixes">My Imported Mixes</string>
+    <string name="MyMixes">My Mixes</string>
+    <string name="Name">Name</string>
+    <string name="NameColon">Name:</string>
+    <string name="NativeDSDForHibyR6">Native DSD for Hiby R5/R6/PRO or Cayin</string>
+    <string name="NativeDSDForHibyR6Summary">Enables native DSD on the Hiby R5, R6 and Hiby R6 PRO or Cayin, which may be accompanied by pops and clicks.</string>
+    <string name="NativeDSDHiResWhenPossible">DoP/Native DSD when possible</string>
+    <string name="NativeDSDHiResWhenPossibleSummary">When enabled, DoP or native DSD mode is used for DSD tracks when the device supports it. When disabled, EQ can be used on DSD tracks.</string>
+    <string name="Network">Network</string>
+    <string name="NetworkAnalyzer">Network analyzer</string>
+    <string name="NetworkBufferSize">Network buffer size</string>
+    <string name="NetworkBufferSizeSummary">Sets the amount of audio that is buffered when using a network source.</string>
+    <string name="NetworkChunkSize">Network chunk size</string>
+    <string name="NetworkChunkSizeSummary">Increasing the chunk size lowers network overhead, but some Android devices do not handle it well. Reselect a track after changing this value.</string>
+    <string name="NetworkFailure">Network failure</string>
+    <string name="NetworkSelection">Network selection</string>
+    <string name="NetworkShare">Network station</string>
+    <string name="NetworkSpeedToLow">The network speed is too low to play even at the lowest quality.</string>
+    <string name="NetworkWifiNeeded">Playing from network requires WiFi!</string>
+    <string name="NewAlbums">New albums</string>
+    <string name="NewPlayLists">New playlists</string>
+    <string name="NewPreset">New preset..</string>
+    <string name="NewReleasesForYou">New Releases For You</string>
+    <string name="NewTidalLogin">The log-in mechanism for TIDAL has changed. You are requested to log in again using the Login button.</string>
+    <string name="NewTracks">New tracks</string>
+    <string name="NextAlbumOnEndQueue">Play next album/folder</string>
+    <string name="NextAlbumOnEndQueueSummary">Automatically plays the next album or folder when the end of the queue is reached. Only works with Library and Folders.</string>
+    <string name="No">No</string>
+    <string name="NoAppForFileSelection">No app was found to handle file/directory selection! Please make sure that the Files app is enabled or ask the manufacturer of your device for a solution.</string>
+    <string name="NoConnectionToPlayServices">Cannot initiate in-app purchase because there is no connection to the Google Play Services! Please restart the Play Store app and this app and try again.</string>
+    <string name="NoDacDetected">No USB audio DAC was detected! Did you attach a USB DAC?</string>
+    <string name="NoHardwareControls">This device has no hardware controls</string>
+    <string name="NoMoreSongsToPlay">No more tracks to play!</string>
+    <string name="NoPlayQueue">No play queue</string>
+    <string name="NoPresetsFound">No presets found!</string>
+    <string name="NoRepeat">No repeat</string>
+    <string name="NoSettingsForChromecast">No settings for Chromecast devices</string>
+    <string name="NoShuffle">No shuffle</string>
+    <string name="NoThanks">No, thanks!</string>
+    <string name="NoUSBDeviceFound">No USB audio device was found!</string>
+    <string name="NoVolumeControl">No volume control</string>
+    <string name="NoWiFiWarning">WiFi is not turned on! Using a cellular data connection may involve carrier costs!</string>
+    <string name="NotLicensed">"Could not validate your USB Audio Player PRO license!
+
+
+ Troubleshooting steps:
+
+* Make sure you are online when starting the app in the first 24 hours after first run. Your app purchase is verified online until a successful validation has been performed at least 24 hours after first run. After this, you will be able to use the app offline without internet connection.
+ * If you are online, please make sure you do not have apps such as Proxy for in-app purchases installed
+
+* Check if the date, time and time zone in the Android settings are correct.
+ * If you just moved to a new Android device, please go into Android settings, Accounts, select the Google account that you used to purchase the app with and select 'Sync now' from the top-right menu. Wait for the 'App data' synchronisation to complete and try again.
+
+
+ For further information and other troubleshooting, please visit the section on solving license issues in our online manual: https://www.extreamsd.com/uapp/licensing.html .
+
+
+"</string>
+    <string name="NoteYouCanDisableThisMessageInSettings">Note: you can disable the messages about decoding MQA that appear and disappear in the Settings.</string>
+    <string name="NowPlaying">Now playing</string>
+    <string name="NrOfColumnsInGrid">Minimum columns in grid view</string>
+    <string name="OnMQAWebsite">On mqa.co.uk</string>
+    <string name="OnUAPPWebsite">On the eXtream website</string>
+    <string name="OneOrMoreTracksAreAlreadyInYourPlaylist">One or more tracks are already in your playlist.</string>
+    <string name="OnePlus3Warning">For the OnePlus, you need to turn off battery optimization for this app. Please open the Android Settings app, select Battery, then the top-right menu, Aggressive doze and hibernation and turn it ON to make sure optimization is disabled for USB Audio Player PRO. Note that this is not the same as leaving the option doze and hibernation off!</string>
+    <string name="OnlineVerification">To verify in-app purchases, the app needs to have internet access one time when starting the app. For questions, please contact support@extreamsd.com</string>
+    <string name="OnlyUseAskedDevs">Only use this function when requested by the developers</string>
+    <string name="OpenAppSetting">Open app settings</string>
+    <string name="OpenBatterySettings">Open battery settings</string>
+    <string name="OpenCurrentTrackDisplayOnStart">Open Current Track display on start</string>
+    <string name="OpenEmailOrExport">Open email app or export the log file?</string>
+    <string name="OpeningTrack">Opening track...</string>
+    <string name="OptimizedAudioQuality">Optimized audio quality</string>
+    <string name="OptimizedConnection">Optimized connection</string>
+    <string name="Options">Options</string>
+    <string name="Orientation">Screen orientation</string>
+    <string name="OrientationSummary">Android 4.3 or higher, requires a restart of the app</string>
+    <string name="OriginalOrder">Original order</string>
+    <string name="OtherRadioStations">Other radio stations</string>
+    <string name="OutOfMemory">"Out of memory!
+Please try restarting your Android device."</string>
+    <string name="OutOfMemoryLoadingGfx">Out of memory loading graphics!</string>
+    <string name="OutputLevel">Output Level</string>
+    <string name="PanelItems">Panel items</string>
+    <string name="PanelItemsSummary">Select the items that you want to display in the slide-out panel. Requires a restart.</string>
+    <string name="ParametricEQ">Parametric EQ</string>
+    <string name="ParentAlreadyAdded">Parent folder was already added!</string>
+    <string name="ParsingPlaylist">Parsing playlist...</string>
+    <string name="PasswordColon">Password:</string>
+    <string name="PauseOnAudioFocusLoss">Pause on audio focus loss</string>
+    <string name="PauseOnBluetoothDisconnected">Pause on Bluetooth disconnect</string>
+    <string name="PauseOnHeadphonesUnplugged">Pause on unplug headphones</string>
+    <string name="PauseOnHeadphonesUnpluggedSummary">Requires restart</string>
+    <string name="PauseOnNotification">Pause on notification</string>
+    <string name="PauseOnNotificationSummary">Pauses on notification and restarts playback afterwards.</string>
+    <string name="PermissionError">The app needs permission for accessing storage to scan for music files and save playlists and presets!</string>
+    <string name="PlayListExists">Playlist already exists!</string>
+    <string name="PlayNext">Play next</string>
+    <string name="PlaySilence">Play silence on Android audio</string>
+    <string name="PlaySilenceOnStart">DAC warm-up time</string>
+    <string name="PlaySilenceOnStartSummary">Use this when you experience that a small part of audio is being skipped when playback is started.</string>
+    <string name="PlaySilenceSummary">May help getting volume buttons to work, but on the other hand can cause stability issues.</string>
+    <string name="PlayThroughAndroid">Play through Android</string>
+    <string name="PlayThroughAndroidQuestion">Play using the Android driver?</string>
+    <string name="PlayThroughAndroidSummary">Plays through Android when no USB audio interface is found.</string>
+    <string name="Playback">Playback</string>
+    <string name="PlaybackFailed">Playback failed!</string>
+    <string name="PlayingSilence">Playing silence...</string>
+    <string name="Playlist">Playlist</string>
+    <string name="PreferredBTCodec">Preferred BT codec</string>
+    <string name="PreferredBTCodecSummary">Switches the BT codec before playback if the codec is available for the currently attached BT device.</string>
+    <string name="PresetName">Preset name</string>
+    <string name="Presets">Presets</string>
+    <string name="PressBackAgainToExit">Press back again to exit</string>
+    <string name="PressHereUnlock">Press here to unlock the full version!</string>
+    <string name="Price">Price:</string>
+    <string name="PrivacyPolicyHuawei">"PRIVACY POLICY
+
+USB Audio Player PRO verifies your in-app purchases through the Huawei license verification server. In order to prevent fraud, it sends your in-app purchase information in an encrypted way. None of this information is shared with other parties, neither can we link this information to individuals as no name or email address will be registered. Should you have any questions, please contact us at support@extreamsd.com"</string>
+    <string name="ProxyUPnPInfo">"Only valid in combination with 'Bit-perfect when possible'.
+
+When disabled: HTTP streams like from TIDAL are directly passed to the renderer without intervention of the app itself.
+When enabled: HTTP streams are fetched by the app and then sent in bit-perfect to the renderer.
+
+Some renderers cannot handle the direct HTTP streams when they lack a file extension."</string>
+    <string name="PurchaseFailed">Purchase failed!</string>
+    <string name="PurchaseWaitingForVerification">Purchase is waiting for verification from server.</string>
+    <string name="Purchased1Year">In the past year.</string>
+    <string name="Purchased3Years">In the past 3 years.</string>
+    <string name="PurchasedAckdButNoInternet">Your purchase of %1$ was acknowledged, but could not be downloaded because there is no internet connection!</string>
+    <string name="PurchasedLongerThan3Years">Longer than 3 years ago.</string>
+    <string name="Qobuz">Qobuz</string>
+    <string name="QobuzPageSize">Batch size</string>
+    <string name="QobuzPageSizeExplanation">Number of items retrieved per batch/query:</string>
+    <string name="QobuzStreaming">Qobuz streaming</string>
+    <string name="Quality">Quality</string>
+    <string name="Quality27">24 bits Studio Master Quality (up to 192kHz)</string>
+    <string name="Quality5">MP3 (320kbps)</string>
+    <string name="Quality6">CD 16-bit 44.1kHz FLAC</string>
+    <string name="Quality7">24 bits Studio Master Quality (up to 96kHz)</string>
+    <string name="Queue">Queue</string>
+    <string name="QueueAlbum">Queue album</string>
+    <string name="QueueAlbumSummary">When tapping on a track in the album view, the album will be queued when this option is enabled. Otherwise, only a single track is queued.</string>
+    <string name="QuickStart">Quick start</string>
+    <string name="QuickStartSummary">Starts playback after a fraction of the chosen network buffer size has been received. Only use on stable network connections.</string>
+    <string name="RadioStation">Radio station</string>
+    <string name="RadioStationsForYou">Radio Stations For You</string>
+    <string name="RadioWifiNeeded">Playing internet radio requires WiFi!</string>
+    <string name="RandomStations">Random Stations</string>
+    <string name="Ready">Ready!</string>
+    <string name="ReallyDelete">Do you really want to delete %1$s?</string>
+    <string name="ReallyDeleteEntry">Do you really want to delete this entry?</string>
+    <string name="ReallyDeleteFile">Do you really want to delete this file?</string>
+    <string name="ReallyDeleteFrom">"Do you really want to delete %1$s?
+Not only will it be removed from the database, it will also be removed from storage and cannot be undone!"</string>
+    <string name="ReallyDeleteFromStorage">"Do you really want to delete %1$s?
+It will be removed from storage and cannot be undone!"</string>
+    <string name="ReallyDeleteItems">Do you really want to delete the selected items? They will not only be removed from the database, but also physically removed and the action cannot be undone.</string>
+    <string name="ReallyDeleteItems2">Do you really want to delete the selected items? They will be physically removed and the action cannot be undone!</string>
+    <string name="ReallyDeletePlayList">Do you really want to delete playlist %1$s?</string>
+    <string name="ReallyDeletePlaylist">Do you really want to delete this playlist?</string>
+    <string name="ReallyDeletePreset">Do you really want to delete preset</string>
+    <string name="ReallyDeleteRecursively">"Do you really want to delete %1$s and all its subdirectories?
+This cannot be undone!"</string>
+    <string name="ReallyRemoveEntry">Do you really want to remove this entry from the list?</string>
+    <string name="Recent">Recent</string>
+    <string name="RecentlyAddedAlbums">Recently added albums</string>
+    <string name="RecentlyAddedTracks">Recently added tracks</string>
+    <string name="RecentlyPlayedAlbums">Recently played albums</string>
+    <string name="RecentlyPlayedTracks">Recently played tracks</string>
+    <string name="RefreshingMusicLibrary">Synchronizing music library</string>
+    <string name="RelatedAlbums">Related Albums</string>
+    <string name="ReleaseDate">Release date</string>
+    <string name="ReleaseUSBAudioDriverOnAudioFocusLossTransient">Release USB audio driver on transient audio focus loss</string>
+    <string name="ReleaseUSBAudioDriverOnAudioFocusLossTransientSummary">"Can allow other apps to play through the USB DAC when the audio focus is lost temporarily, for example with a phone call. Depends on the Android device's implementation whether this works."</string>
+    <string name="ReleaseUSBAudioDriverOnFocusLoss">Release USB audio driver on audio focus loss</string>
+    <string name="ReleaseUSBAudioDriverOnFocusLossSummary">"Can allow other apps to play through the USB DAC when the audio focus is lost, for example when starting playback in another app. Depends on the Android device's implementation whether this works."</string>
+    <string name="RemoveEntry">Remove entry</string>
+    <string name="RemoveFromQobuzFavorites">Remove from Qobuz favourites</string>
+    <string name="RemoveFromQobuzPlayList">Remove from Qobuz playlist</string>
+    <string name="RemoveFromQueue">Remove from queue</string>
+    <string name="RemoveFromTidalFavorites">Remove from TIDAL favourites</string>
+    <string name="RemoveFromTidalPlaylist">Remove from TIDAL playlist</string>
+    <string name="Removed">Removed!</string>
+    <string name="Repeat">Repeat</string>
+    <string name="RepeatCurrent">Repeat current</string>
+    <string name="ReplayGain">Replay gain</string>
+    <string name="ReplayGainOffset">Replay gain compensation</string>
+    <string name="ReplayGainOffsetSummary">Adds an amount of gain to the replay gain.</string>
+    <string name="ReplayGainSummary">Uses gain information from the files to make volumes between tracks more equal.</string>
+    <string name="ReportProblem">We would appreciate it if you could report this problem to support@extreamsd.com so we can try to solve it as quickly as possible. Please also tell us the steps you did to get to this error</string>
+    <string name="RequestBTPermission">Request Bluetooth CONNECT permission</string>
+    <string name="RequestBTPermissionSummary">In order to display and select the BT codec, the app requires this permission which will also request permission for coarse location (unused by the app). Does not work on every device!</string>
+    <string name="RequestRecordPermission">Request recording permission</string>
+    <string name="RequestRecordPermissionSummary">"Note that the app NEVER records audio, but when granted this permission, it allows to enable the option to 'Always start' the app when a DAC is connected."</string>
+    <string name="Rescan">Rescan</string>
+    <string name="Reset">Reset</string>
+    <string name="ResetAll">Reset all</string>
+    <string name="ResetSettings">Reset settings</string>
+    <string name="ResetSettingsAreYouSure">Are you sure you want to reset all settings?</string>
+    <string name="ResetSettingsSummary">Resets all settings. Please restart afterwards.</string>
+    <string name="RestoreUPnPCastConnection">Restore UPnP cast connection</string>
+    <string name="RestoreUPnPCastConnectionSummary">Restores the connection to the UPnP renderer on start-up when the renderer is available within 5 seconds.</string>
+    <string name="RestoredUPnPConnection">Restored UPnP connection</string>
+    <string name="RestoringUPnPConnection">Restoring UPnP connection...</string>
+    <string name="RevokeAccess">Revoke access</string>
+    <string name="RoundedCorners">Rounded corners</string>
+    <string name="RoundedCornersSummary">Only works for the Current track display!</string>
+    <string name="S6Note5Warning">"The Android 7 update for the S6 and Note 5 contains a bug where 32-bit playback results in hiss when using the device's headphone jack. The problem is reported to Samsung, but for now you can enable 'Force 16-bit' to work around it when you do not use a USB DAC."</string>
+    <string name="SambaV1">Samba V1</string>
+    <string name="SambaV2">Samba V2/V3</string>
+    <string name="Save">Save</string>
+    <string name="SavePreset">Save preset</string>
+    <string name="Scan">Scan</string>
+    <string name="ScanAudioProperties">Scan audio properties</string>
+    <string name="ScanAudioPropertiesSummary">Required to show MQA and HiRes logo and speeds up the display of embedded album art. This only affects tracks that are also present in the Android media database.</string>
+    <string name="ScanEasyTitle">Scan for audio files</string>
+    <string name="ScanMQAWithoutFileExtension">Scan URL without file extension</string>
+    <string name="ScanMQAWithoutFileExtensionSummary">"Determine if a track is MQA for URL's without file extension (can happen on some NAS devices). Can cause a slow down."</string>
+    <string name="ScreenAlwaysOn">Always keep screen on</string>
+    <string name="ScreenAlwaysOnSummary">Tries to keep the screen on at all times, which may help if you hear audio interruptions when the screen is turned off.</string>
+    <string name="ScrollTitleText">Scroll title</string>
+    <string name="ScrollTitleTextSummary">Scrolls the title in the mini player and current song display if it is too long to fit.</string>
+    <string name="Search">Search</string>
+    <string name="Searching">Searching...</string>
+    <string name="SelectFolderForExport">Please select the folder to export presets to in the next screen. A presets folder is created here if not present yet.</string>
+    <string name="SelectFolderForImport">Please select the folder to import presets from in the next screen.</string>
+    <string name="SelectOutputDevice">Select output device</string>
+    <string name="SelectPlaylistsFolderForExport">Please select the folder to export playlists to in the next screen. A PlayListsV3 folder is created here if not present yet.</string>
+    <string name="SelectPlaylistsFolderForImport">Please select a PlayListsV3 folder to import playlists from in the next screen.</string>
+    <string name="SelectPlaylistsFolderForM3UExport">Please select the folder to export the M3U file to.</string>
+    <string name="SelectRadioStationsFolderForExport">Please select the folder to export the radio stations to as an XML file in the next screen.</string>
+    <string name="SelectRadioStationsFolderForImport">Please select a UAPPRadioStations.xml file to import radio stations from in the next screen.</string>
+    <string name="SendEmail">Send email</string>
+    <string name="SendLogToDevelopers">Send log to developers</string>
+    <string name="SendReport">Send report</string>
+    <string name="SetImage">Set image</string>
+    <string name="Settings">Settings</string>
+    <string name="Share">Share</string>
+    <string name="ShareName">Share name</string>
+    <string name="SharedElementAnimation">Animations</string>
+    <string name="SharedElementAnimationSummary">Shared elements transitions. Turning animations off can speed up screen transitions.</string>
+    <string name="SharedElementAnimationTime">Animation time</string>
+    <string name="SharedElementAnimationTimeSummary">Shared elements transition time. This is the transition time after images on the target screen have been loaded.</string>
+    <string name="Shoutcast">Shoutcast radio</string>
+    <string name="ShowAlbum">Show album</string>
+    <string name="ShowAlbumYear">Show album year</string>
+    <string name="ShowAlbums">Show albums</string>
+    <string name="ShowAlbumsOfArtist">Show albums of artist</string>
+    <string name="ShowAllTracks">Show all tracks</string>
+    <string name="ShowAlphabetIndexer">Alphabet indexer</string>
+    <string name="ShowAndroidDBPlaylists">Android DB playlists</string>
+    <string name="ShowAndroidDBPlaylistsSummary">Displays playlists from the Android media database</string>
+    <string name="ShowMQAWarning">Show MQA playback information</string>
+    <string name="ShowMQAWarningSummary">A brief alert appears when an MQA file is being played, but no MQA decoding is taking place.</string>
+    <string name="ShowMeta">Meta data</string>
+    <string name="ShowReleaseNotes">Show release notes</string>
+    <string name="ShowReleaseNotesSummary">Show release notes after a new version has been installed.</string>
+    <string name="ShowShuffleAndRepeat">Show shuffle and repeat</string>
+    <string name="ShowShuffleAndRepeatSummary">Displays the shuffle and repeat buttons in the current song display.</string>
+    <string name="ShowTrackNumbers">Show track numbers</string>
+    <string name="ShowTrackNumbersInAlbumView">Show track numbers in Album view</string>
+    <string name="ShowTrackNumbersInAlbumViewSummary">Shows the track numbers in front of the track title in Album view.</string>
+    <string name="ShowTrackNumbersSummary">Shows the track numbers in front of the track title (may require a restart).</string>
+    <string name="ShowTracksFromArtist">Show tracks from artist</string>
+    <string name="ShowVolumeDialogOnVolumeRocker">Show dialog on volume button</string>
+    <string name="ShowVolumeDialogOnVolumeRockerSummary">Displays the volume/EQ dialog when pressing a volume rocker button when a USB DAC is attached.</string>
+    <string name="Shuffle">Shuffle</string>
+    <string name="ShuffleAndAddToQueueBehavior">"'Add to queue' and shuffle behavior"</string>
+    <string name="ShuffleCurrentQueue">Shuffle current queue</string>
+    <string name="ShuffleDatabase">Shuffle database</string>
+    <string name="ShuffleMode">Shuffle mode</string>
+    <string name="SimilarArtists">Similar Artists</string>
+    <string name="SizeDown">Size ↓</string>
+    <string name="SizeUp">Size ↑</string>
+    <string name="Skip">Skip</string>
+    <string name="SleepTimer">Sleep timer</string>
+    <string name="SoftwareVolumeControl">Software volume control</string>
+    <string name="SongCacheCleared">Song cache cleared!</string>
+    <string name="SortBy">Sort by...</string>
+    <string name="SpaceBetweenGridItems">Space between grid items</string>
+    <string name="SpaceSeconds">seconds</string>
+    <string name="SpeakTrackInfo">Speak track information</string>
+    <string name="SpeakTrackInfoSummary">Generates audio that speaks track information like title and artist at the start of a track (PCM tracks only).</string>
+    <string name="StaffPicksNewAlbums">Staff picks: New albums</string>
+    <string name="StaffPicksNewPlayLists">Staff picks: New playlists</string>
+    <string name="StaffPicksNewTracks">Staff picks: New tracks</string>
+    <string name="Start">Start</string>
+    <string name="StartUPnPRenderer">Start UPnP renderer</string>
+    <string name="StartWithSongSelectionScreen">Start with song selection screen (experimental!)</string>
+    <string name="StartWithSongSelectionScreenSummary">"The app will start with the song selection screen instead of the 'now playing' screen. Requires an app restart."</string>
+    <string name="StationsBasedOnNowPlayingInfo">Stations Based on Now Playing Info</string>
+    <string name="StationsByGenre">Stations by Genre</string>
+    <string name="StationsByKeywordSearch">Stations by Keyword Search</string>
+    <string name="StereoVolumeSlider">Stereo hardware volume slider</string>
+    <string name="StereoVolumeSliderSummary">Disable if you want to control each hardware volume slider separately.</string>
+    <string name="StopAfterSongEnds">Stop after song ends</string>
+    <string name="StopAfterSongEndsSummary">Stops playback after a song ends. This can be useful for performing artists.</string>
+    <string name="StopOnTaskRemoved">Stop on task removal</string>
+    <string name="StopOnTaskRemovedSummary">When disabled, the app will continue playing in the background when closing the activity in the Android Overview screen</string>
+    <string name="StopWhenQueueEndsAndShuffle">Stop at end of shuffle</string>
+    <string name="StopWhenQueueEndsAndShuffleSummary">Stops playback when the end of the queue is reached in shuffle mode.</string>
+    <string name="SupportedFormats">Supported formats</string>
+    <string name="SwipeBetweenTabs">Swipe between tabs</string>
+    <string name="SwipeBetweenTabsSummary">Disabling this will prevent accidental switching between tabs when scrolling in a Library section. Requires a restart or recreation of the view.</string>
+    <string name="SwipeLRForNextPrevSong">Swipe left/right for next/previous track</string>
+    <string name="SwipeLRToRemoveSong">Swipe left or right to remove a track</string>
+    <string name="SwipeUDForNextPrevAlbum">Swipe up/down for next/previous album</string>
+    <string name="SwitchAccount">Switch account</string>
+    <string name="Synchronize">Synchronize</string>
+    <string name="System">System</string>
+    <string name="TIDALAnimations">Animations are only active for the Library. You can enable them in the User Interface settings for TIDAL and Qobuz as well, but it may cause a slowdown.</string>
+    <string name="TIDALFavouritesHint">To access your favourites, please tap on the heart icon at the bottom right.</string>
+    <string name="TTSDelay">Delay after start of the track</string>
+    <string name="TTSElements">Track information</string>
+    <string name="TargetHeadPhonesType">Target headphones type:</string>
+    <string name="TenBandEQHint">"The parameters of the 10-band parametric EQ are separate from the 'normal' 6-band EQ, so the graph in the 6-band EQ will not be updated when you change these values."</string>
+    <string name="TenBands">10 bands</string>
+    <string name="ThisTrackIsAlreadyInYourPlaylist">This track is already in your playlist.</string>
+    <string name="Tidal">TIDAL</string>
+    <string name="Tidal2">TIDAL</string>
+    <string name="TidalInfoLogin">To access the TIDAL streaming service, please use the Login button.</string>
+    <string name="TidalLoginFacebook">Having trouble logging in or would you like to log in using a Facebook/Twitter/Apple account? Please use this button which will open a web browser:</string>
+    <string name="TidalQualityChanged">Note that changing the quality setting has no effect on songs in the current playlist. You need to reselect the songs/album in order for the new quality setting to have effect.</string>
+    <string name="TidalQualityHigh">High (320Kbps MP4)</string>
+    <string name="TidalQualityLossless">Lossless</string>
+    <string name="TidalQualityLow">Low (96Kbps MP4)</string>
+    <string name="TidalRisingNewAlbums">TIDAL Rising: New albums</string>
+    <string name="TidalRisingNewArtists">TIDAL Rising: New artists</string>
+    <string name="TidalRisingNewPlayLists">TIDAL Rising: New playlists</string>
+    <string name="TidalRisingNewTracks">TIDAL Rising: New tracks</string>
+    <string name="TidalStreaming">TIDAL streaming</string>
+    <string name="TimeUntilSleep">Time until sleep (H:M:S) :</string>
+    <string name="ToggleTBEQ">Hint: the speaker icon at the top toggles the EQ on/off!</string>
+    <string name="ToggleViewType">Grid/list</string>
+    <string name="TooFewItemsToShuffle">Too few tracks to shuffle!</string>
+    <string name="Top100Stations">Top 100 Stations</string>
+    <string name="TopAlbums">Top albums</string>
+    <string name="TopTracks">Top tracks</string>
+    <string name="TrackNumber">Track number</string>
+    <string name="TrackRadio">Track radio</string>
+    <string name="TrackRemoved">Track removed</string>
+    <string name="TracksAdded">Tracks added successfully</string>
+    <string name="Try">Try</string>
+    <string name="TweakRoot">Tweak for devices with root access</string>
+    <string name="TweakRootSummary">If you experience glitching, especially when the screen is off, this option can possibly help. Only works on devices with root access.</string>
+    <string name="Tweaks">USB audio tweaks</string>
+    <string name="UPnP">UPnP</string>
+    <string name="UPnPControlClient">UPnP control client</string>
+    <string name="UPnPControlClientMode">Control client mode</string>
+    <string name="UPnPControlClientModeSummary">Serve individual files as they are or serve the UAPP output as a stream (including MQA decoding when applicable)</string>
+    <string name="UPnPDLNA">UPnP/DLNA servers</string>
+    <string name="UPnPKeepAppAliveFirstTime">Make sure to keep the background service active: using the back button or removing the app from the recent activities will also stop the UPnP renderer.</string>
+    <string name="UPnPRenderer">UPnP renderer</string>
+    <string name="UPnPRendererBitPerfect">Bit-perfect when possible</string>
+    <string name="UPnPRendererForceDSD">Force serving DSD stream</string>
+    <string name="UPnPRendererIsMQADecoder">UPnP renderer is a MQA decoder</string>
+    <string name="UPnPRendererProxy">Proxy for HTTP</string>
+    <string name="UPnPRendererSendDSDAsPCM">Force sending DSD as PCM</string>
+    <string name="UPnPRendererServiceName">Renderer service name</string>
+    <string name="UPnPRendererServiceNameSummary">Change when you have multiple devices running the UPnP renderer service</string>
+    <string name="UPnPRendererSupportsGapless">UPnP renderer supports gapless playback</string>
+    <string name="UPnPServerServiceName">File server name</string>
+    <string name="UPnPServerServiceNameSummary">Change when you have multiple devices running the UPnP server service</string>
+    <string name="UPnPSort">UPnP sort</string>
+    <string name="UPnPSortSummary">Disable if you get an error about invalid sort criteria from your UPnP server.</string>
+    <string name="UPnPVolume">UPnP volume</string>
+    <string name="USBAudioDeviceInitialized">USB audio device initialized!</string>
+    <string name="USBAudioSettings">USB audio</string>
+    <string name="USBDetached">USB device detached!</string>
+    <string name="USBStorage">USB storage</string>
+    <string name="USBStorageExplanation">If you have a USB storage device connected, you can select it in the next screen from the top-left menu. We only recommend adding tracks from USB storage to the Library when the device is not frequently removed.</string>
+    <string name="USBTweak1">USB tweak 1</string>
+    <string name="USBTweak1Summary">Disables clock information from the DAC, so it can actually introduce glitches as well!</string>
+    <string name="USBTweak2">USB tweak 2</string>
+    <string name="USBTweak2Summary">"Translates the buffer size preference into USB packet sizes more accurately for USB2 DAC's. May cause device restarts if the buffer size it too high on certain devices (Sony primarily). If this happens, limit your buffer size to 100 milliseconds."</string>
+    <string name="USBTweak3">USB tweak 3</string>
+    <string name="USBTweak3Summary">Prefers less transfers and more packets per transfer.</string>
+    <string name="Undo">Undo</string>
+    <string name="UnlockFullVersion">Unlock full version</string>
+    <string name="UnsupportedFileFormat">No active track!</string>
+    <string name="Up">Up</string>
+    <string name="UpSample">Upsample</string>
+    <string name="UpSampleSummary">Resample to the highest sampling rate of the DAC (except for DSD). Will usually give LOWER quality due to resampling!</string>
+    <string name="Update">Update</string>
+    <string name="UpdateAfterCrash">Unfortunately, the app experienced an unexpected exit on the previous use. We recommend updating to the latest version.</string>
+    <string name="UpdatingTracks">"Determining audio properties…
+(%1$d tracks/minute)"</string>
+    <string name="UseAndroidDBArt">Android DB album art</string>
+    <string name="UseAndroidDBArtSummary">When no album art is found, the app queries the Android media database for artwork where some album art grabber apps store downloaded artwork.</string>
+    <string name="UseAndroidDBForPreScan">Quick scan using the Android media database</string>
+    <string name="UseAndroidDBForPreScanSummary">When enabled, meta data is taken from the Android media database for all audio formats that are known to Android. This allows you to use the Library almost instantaneously if you only have such tracks.</string>
+    <string name="UseAppSettings">Use app settings</string>
+    <string name="UseBTHiRes">Use with the HiRes Direct driver</string>
+    <string name="UseBTHiResSummary">On many devices supporting the HiRes Direct mode, enabling this option will bypass the Android Mixer and will deliver the audio in higher quality. Does not work on every device.</string>
+    <string name="UseLastFM">Last.fm scrobbling</string>
+    <string name="UseLastFMSummary">"Sends 'Now playing' info and scrobbles to Last.fm"</string>
+    <string name="UseUPnPArtURL">Use UPnP art URL</string>
+    <string name="UseUPnPArtURLSummary">"When disabled, the track's embedded album art is used when present, usually providing higher image quality."</string>
+    <string name="UseUSB">Use USB DAC</string>
+    <string name="UseUSBSummary">"When enabled, the app will check if a USB interface/DAC is connected and warn when none is found. In this way, you will be sure that the app's driver is used when playing back. If you never use a USB DAC, you can disable this option."</string>
+    <string name="UseVolumeButtonForTrackSwitching">Next/prev track</string>
+    <string name="UseVolumeButtonForTrackSwitchingSummary">This allows you to skip to the next or previous track with the physical volume buttons of your Android device when the screen is off or in the background. May not work on all models and may use more battery power.</string>
+    <string name="UseWhatIsCurrentlyActive">Use what is currently active</string>
+    <string name="UserInterface">User interface</string>
+    <string name="UserNameColon">User name:</string>
+    <string name="UserPwdEmpty">User name and password may not be empty!</string>
+    <string name="ValidationError">Validation error</string>
+    <string name="ViewAll">View all</string>
+    <string name="ViewMore">View more</string>
+    <string name="VoiceSelection">Voice selection</string>
+    <string name="Volume">Volume</string>
+    <string name="VolumeControl">USB Volume control</string>
+    <string name="VolumeControlSummary">The volume control at the top can either control software or hardware volume, or can be completely disabled. Stop playback first before changing this item.</string>
+    <string name="VolumeKeys">Use volume buttons</string>
+    <string name="VolumeKeysSummary">Enables the hardware volume buttons on your Android device.</string>
+    <string name="VolumeRocker">Use volume rocker buttons</string>
+    <string name="VolumeRockerSummary">This allows you to change the volume with the physical volume buttons of your Android device when the app is in the background or the screen is turned off. May not work on all models and may use more battery power.</string>
+    <string name="VolumeSteps">Volume steps</string>
+    <string name="VolumeStepsSummary">Controls the number of steps from silence to full volume.</string>
+    <string name="WarnMotoMultiVolume">If you experience a crash after stopping playback or if modifying the volume causes silent playback, you need to disable the Multi-volume option in the Android Settings app</string>
+    <string name="Warning">Warning</string>
+    <string name="WebDAV">WebDAV</string>
+    <string name="WelcomeTrial">"Welcome
+
+
+Thank you for trying out USB Audio Player PRO! We hope you enjoy using it.
+
+ There are some limitations in this demo:
+
+* A limited number of songs can be played back
+ * The app will exit after 20 minutes
+
+* The app will expire completely after a certain amount of usage
+
+ If you like it, please buy the full version from Google Play by pressing the 'Buy now' button"</string>
+    <string name="WiFi">WiFi</string>
+    <string name="WiFiRenderer">You need to have WiFi turned on in order to use the UPnP renderer. If you do not have a WiFi network, enabling the WiFi hotspot on your device may help.</string>
+    <string name="Year">Year</string>
+    <string name="Yes">Yes</string>
+    <string name="abc_action_bar_home_description">Navigate home</string>
+    <string name="abc_action_bar_up_description">Navigate up</string>
+    <string name="abc_action_menu_overflow_description">More options</string>
+    <string name="abc_action_mode_done">Done</string>
+    <string name="abc_activity_chooser_view_see_all">See all</string>
+    <string name="abc_activitychooserview_choose_application">Choose an app</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Search…</string>
+    <string name="abc_searchview_description_clear">Clear query</string>
+    <string name="abc_searchview_description_query">Search query</string>
+    <string name="abc_searchview_description_search">Search</string>
+    <string name="abc_searchview_description_submit">Submit query</string>
+    <string name="abc_searchview_description_voice">Voice search</string>
+    <string name="abc_shareactionprovider_share_with">Share with</string>
+    <string name="abc_shareactionprovider_share_with_application">Share with %s</string>
+    <string name="abc_toolbar_collapse_description">Collapse</string>
+    <string name="action_requires_a_network_connection_wifi_3g_">This action requires an internet connection!</string>
+    <string name="add_queue_to_playlist">Add queue to playlist</string>
+    <string name="add_to_other_radio_stations">"Add to 'Other radio stations'"</string>
+    <string name="add_to_playlist">Add to a playlist</string>
+    <string name="album_name">Album name</string>
+    <string name="albums">Albums</string>
+    <string name="alphabetically">Alphabetically</string>
+    <string name="androidx_startup">androidx.startup</string>
+    <string name="app_name">USB Audio Player PRO</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="artists">Artists</string>
+    <string name="best_sellers">BESTSELLERS</string>
+    <string name="bottom_sheet_behavior">com.google.android.material.bottomsheet.BottomSheetBehavior</string>
+    <string name="bottomsheet_action_collapse">Collapse the bottom sheet</string>
+    <string name="bottomsheet_action_expand">Expand the bottom sheet</string>
+    <string name="bottomsheet_action_expand_halfway">Expand halfway</string>
+    <string name="bottomsheet_drag_handle_clicked">Drag handle double-tapped</string>
+    <string name="bottomsheet_drag_handle_content_description">Drag handle</string>
+    <string name="call_notification_answer_action">Answer</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Decline</string>
+    <string name="call_notification_hang_up_action">Hang Up</string>
+    <string name="call_notification_incoming_text">Incoming call</string>
+    <string name="call_notification_ongoing_text">Ongoing call</string>
+    <string name="call_notification_screening_text">Screening an incoming call</string>
+    <string name="cancel">Cancel</string>
+    <string name="cannot_play_the_track_because_another_one_is_still_being_prepared">Cannot play the track because another one is still being prepared!</string>
+    <string name="character_counter_content_description">Characters entered %1$d of %2$d</string>
+    <string name="character_counter_overflowed_content_description">Character limit exceeded %1$d of %2$d</string>
+    <string name="character_counter_pattern">%1$d/%2$d</string>
+    <string name="clear_playlist">Clear playlist</string>
+    <string name="clear_text_end_icon_content_description">Clear text</string>
+    <string name="common_google_play_services_enable_button">Enable</string>
+    <string name="common_google_play_services_enable_text">"%1$s won't work unless you enable Google Play services."</string>
+    <string name="common_google_play_services_enable_title">Enable Google Play services</string>
+    <string name="common_google_play_services_install_button">Install</string>
+    <string name="common_google_play_services_install_text">"%1$s won't run without Google Play services, which are missing from your device."</string>
+    <string name="common_google_play_services_install_title">Get Google Play services</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play services availability</string>
+    <string name="common_google_play_services_notification_ticker">Google Play services error</string>
+    <string name="common_google_play_services_unknown_issue">%1$s is having trouble with Google Play services. Please try again.</string>
+    <string name="common_google_play_services_unsupported_text">"%1$s won't run without Google Play services, which are not supported by your device."</string>
+    <string name="common_google_play_services_update_button">Update</string>
+    <string name="common_google_play_services_update_text">"%1$s won't run unless you update Google Play services."</string>
+    <string name="common_google_play_services_update_title">Update Google Play services</string>
+    <string name="common_google_play_services_updating_text">"%1$s won't run without Google Play services, which are currently updating."</string>
+    <string name="common_google_play_services_wear_update_text">New version of Google Play services needed. It will update itself shortly.</string>
+    <string name="common_open_on_phone">Open on phone</string>
+    <string name="common_signin_button_text">Sign in</string>
+    <string name="common_signin_button_text_long">Sign in with Google</string>
+    <string name="copy">Copy</string>
+    <string name="crash_dialog_comment_prompt">Just before this crash I did:</string>
+    <string name="crash_toast_text">We are sorry to say that the app crashed, please select your email client, describe what you were doing just before the crash and send the email to help fix the issue!</string>
+    <string name="created_time">Created Time</string>
+    <string name="date_added">Date added</string>
+    <string name="date_modified">Date modified</string>
+    <string name="decoder_requires_882_and_96">"MQA playback requires the DAC to support 96kHz!
+"</string>
+    <string name="decoder_requires_an_in_app_purchase">"MQA playback requires an in-app purchase.
+"</string>
+    <string name="decoder_requires_an_in_app_purchase_demo">"MQA playback requires an in-app purchase which is not possible in this trial version.
+"</string>
+    <string name="default_web_client_id">370354750339-pal7jbbd1tn15p5u09pn51a8f8m62ees.apps.googleusercontent.com</string>
+    <string name="delete_item">Delete</string>
+    <string name="durationformatlong">%1$d:%3$02d:%5$02d</string>
+    <string name="durationformatshort">%2$d:%5$02d</string>
+    <string name="editor_picks">SELECTED BY QOBUZ</string>
+    <string name="enter_value_between">Enter value between %1$.2f and %2$.2f</string>
+    <string name="error_a11y_label">Error: invalid</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="error_logging_in">Error logging in!</string>
+    <string name="error_logging_into_tidal_">Error logging into TIDAL: username/password incorrect! Please make sure to use actual TIDAL credentials, not a Facebook/Twitter login.</string>
+    <string name="error_logging_into_tidal_timeout">Error logging into TIDAL because of a network timeout!</string>
+    <string name="example">example</string>
+    <string name="expand_button_title">Advanced</string>
+    <string name="exposed_dropdown_menu_content_description">Show dropdown menu</string>
+    <string name="fab_transformation_scrim_behavior">com.google.android.material.transformation.FabTransformationScrimBehavior</string>
+    <string name="fab_transformation_sheet_behavior">com.google.android.material.transformation.FabTransformationSheetBehavior</string>
+    <string name="failure_logging_into_tidal_">"Failure logging into TIDAL: "</string>
+    <string name="favourites">Favourites</string>
+    <string name="fcm_fallback_notification_channel_label">Miscellaneous</string>
+    <string name="firebase_database_url">https://uapp-16fdc.firebaseio.com</string>
+    <string name="gcm_defaultSenderId">370354750339</string>
+    <string name="genres">Genres</string>
+    <string name="google_api_key">AIzaSyDckkkgFoZB42v13tToC5t3VP7qH4a1a90</string>
+    <string name="google_app_id">1:370354750339:android:292d379feac74770d12cb6</string>
+    <string name="google_crash_reporting_api_key">AIzaSyDckkkgFoZB42v13tToC5t3VP7qH4a1a90</string>
+    <string name="google_storage_bucket">uapp-16fdc.appspot.com</string>
+    <string name="hello">Hello World!</string>
+    <string name="hide_bottom_view_on_scroll_behavior">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
+    <string name="ic_media_route_learn_more_accessibility">Learn how to cast</string>
+    <string name="icon_content_description">Dialog Icon</string>
+    <string name="ignoringBatteryOptimization">Ignoring battery optimisation</string>
+    <string name="info_errorlist_folders">Error while listing folders</string>
+    <string name="info_file">File</string>
+    <string name="info_folder">Folder</string>
+    <string name="info_items">items</string>
+    <string name="info_still_loading">The device is still being loaded, please wait and try again</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="loadingQueue">Loading queue…</string>
+    <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
+    <string name="m3_ref_typeface_brand_medium">sans-serif-medium</string>
+    <string name="m3_ref_typeface_brand_regular">sans-serif</string>
+    <string name="m3_ref_typeface_plain_medium">sans-serif-medium</string>
+    <string name="m3_ref_typeface_plain_regular">sans-serif</string>
+    <string name="m3_sys_motion_easing_emphasized">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="m3_sys_motion_easing_emphasized_accelerate">cubic-bezier(0.3, 0, 0.8, 0.2)</string>
+    <string name="m3_sys_motion_easing_emphasized_decelerate">cubic-bezier(0.1, 0.7, 0.1, 1)</string>
+    <string name="m3_sys_motion_easing_emphasized_path_data">M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1</string>
+    <string name="m3_sys_motion_easing_legacy">cubic-bezier(0.4, 0, 0.2, 1)</string>
+    <string name="m3_sys_motion_easing_legacy_accelerate">cubic-bezier(0.4, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_legacy_decelerate">cubic-bezier(0, 0, 0.2, 1)</string>
+    <string name="m3_sys_motion_easing_linear">cubic-bezier(0, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_standard">cubic-bezier(0.2, 0, 0, 1)</string>
+    <string name="m3_sys_motion_easing_standard_accelerate">cubic-bezier(0.3, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_standard_decelerate">cubic-bezier(0, 0, 0, 1)</string>
+    <string name="material_clock_display_divider">:</string>
+    <string name="material_clock_toggle_content_description">Select AM or PM</string>
+    <string name="material_hour_24h_suffix">%1$s hours</string>
+    <string name="material_hour_selection">Select hour</string>
+    <string name="material_hour_suffix">"%1$s o'clock"</string>
+    <string name="material_minute_selection">Select minutes</string>
+    <string name="material_minute_suffix">%1$s minutes</string>
+    <string name="material_motion_easing_accelerated">cubic-bezier(0.4, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_decelerated">cubic-bezier(0.0, 0.0, 0.2, 1.0)</string>
+    <string name="material_motion_easing_emphasized">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="material_motion_easing_linear">cubic-bezier(0.0, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_standard">cubic-bezier(0.4, 0.0, 0.2, 1.0)</string>
+    <string name="material_slider_range_end">Range end</string>
+    <string name="material_slider_range_start">Range start</string>
+    <string name="material_slider_value">Value</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Switch to clock mode for the time input.</string>
+    <string name="material_timepicker_hour">Hour</string>
+    <string name="material_timepicker_minute">Minute</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Select time</string>
+    <string name="material_timepicker_text_input_mode_description">Switch to text input mode for the time input.</string>
+    <string name="moods">Moods</string>
+    <string name="most_featured">most-featured</string>
+    <string name="most_streamed">MOST STREAMED</string>
+    <string name="mr_button_content_description">Cast</string>
+    <string name="mr_cast_button_connected">Cast. Connected</string>
+    <string name="mr_cast_button_connecting">Cast. Connecting</string>
+    <string name="mr_cast_button_disconnected">Cast. Disconnected</string>
+    <string name="mr_cast_dialog_title_view_placeholder">No info available</string>
+    <string name="mr_chooser_looking_for_devices">Looking for devices...</string>
+    <string name="mr_chooser_searching">Finding devices</string>
+    <string name="mr_chooser_title">Cast to</string>
+    <string name="mr_chooser_wifi_learn_more"><a href="https://support.google.com/chromecast/?p=trouble-finding-devices">Learn more</a></string>
+    <string name="mr_chooser_wifi_warning_description_car">Make sure the other device is on the same Wi-Fi network as this car</string>
+    <string name="mr_chooser_wifi_warning_description_phone">Make sure the other device is on the same Wi-Fi network as this phone</string>
+    <string name="mr_chooser_wifi_warning_description_tablet">Make sure the other device is on the same Wi-Fi network as this tablet</string>
+    <string name="mr_chooser_wifi_warning_description_tv">Make sure the other device is on the same Wi-Fi network as this tv</string>
+    <string name="mr_chooser_wifi_warning_description_unknown">Make sure the other device is on the same Wi-Fi network as this device</string>
+    <string name="mr_chooser_wifi_warning_description_watch">Make sure the other device is on the same Wi-Fi network as this watch</string>
+    <string name="mr_chooser_zero_routes_found_title">No devices available</string>
+    <string name="mr_controller_album_art">Album art</string>
+    <string name="mr_controller_casting_screen">Casting screen</string>
+    <string name="mr_controller_close_description">Close</string>
+    <string name="mr_controller_collapse_group">Collapse</string>
+    <string name="mr_controller_disconnect">Disconnect</string>
+    <string name="mr_controller_expand_group">Expand</string>
+    <string name="mr_controller_no_info_available">No info available</string>
+    <string name="mr_controller_no_media_selected">No media selected</string>
+    <string name="mr_controller_pause">Pause</string>
+    <string name="mr_controller_play">Play</string>
+    <string name="mr_controller_stop">Stop</string>
+    <string name="mr_controller_stop_casting">Stop casting</string>
+    <string name="mr_controller_volume_slider">Volume slider</string>
+    <string name="mr_dialog_default_group_name">Group</string>
+    <string name="mr_dialog_groupable_header">Add a device</string>
+    <string name="mr_dialog_transferable_header">Play on a group</string>
+    <string name="mr_system_route_name">System</string>
+    <string name="mr_user_route_category_name">Devices</string>
+    <string name="mtrl_badge_numberless_content_description">New notification</string>
+    <string name="mtrl_checkbox_button_icon_path_checked">M14,18.2 11.4,15.6 10,17 14,21 22,13 20.6,11.6z</string>
+    <string name="mtrl_checkbox_button_icon_path_group_name">icon</string>
+    <string name="mtrl_checkbox_button_icon_path_indeterminate">M13.4,15 11,15 11,17 13.4,17 21,17 21,15z</string>
+    <string name="mtrl_checkbox_button_icon_path_name">icon path</string>
+    <string name="mtrl_checkbox_button_path_checked">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z</string>
+    <string name="mtrl_checkbox_button_path_group_name">button</string>
+    <string name="mtrl_checkbox_button_path_name">button path</string>
+    <string name="mtrl_checkbox_button_path_unchecked">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z M23,23H9V9h14V23z</string>
+    <string name="mtrl_checkbox_state_description_checked">Checked</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Partially checked</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Not checked</string>
+    <string name="mtrl_chip_close_icon_content_description">Remove %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">More than %1$d new notifications</string>
+    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
+    <string name="mtrl_picker_a11y_next_month">Change to next month</string>
+    <string name="mtrl_picker_a11y_prev_month">Change to previous month</string>
+    <string name="mtrl_picker_announce_current_range_selection">Start date selection: %1$s – End date selection: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Current selection: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">none</string>
+    <string name="mtrl_picker_cancel">Cancel</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Select Date</string>
+    <string name="mtrl_picker_date_header_unselected">Selected date</string>
+    <string name="mtrl_picker_day_of_week_column_header">Column of days: %1$s</string>
+    <string name="mtrl_picker_end_date_description">End date %1$s</string>
+    <string name="mtrl_picker_invalid_format">Invalid format.</string>
+    <string name="mtrl_picker_invalid_format_example">Example: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Use: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Invalid range.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Navigate to current year %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigate to year %1$d</string>
+    <string name="mtrl_picker_out_of_range">Out of range: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Start date – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – End date</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Select Range</string>
+    <string name="mtrl_picker_range_header_unselected">Start date – End date</string>
+    <string name="mtrl_picker_save">Save</string>
+    <string name="mtrl_picker_start_date_description">Start date %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Date</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">End date</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Start date</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">Today %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Switch to calendar input mode</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Tap to switch to Calendar view</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Switch to text input mode</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Tap to switch to year view</string>
+    <string name="mtrl_switch_thumb_group_name">circle_group</string>
+    <string name="mtrl_switch_thumb_path_checked">M4,16 A12,12 0 0,1 16,4 H16 A12,12 0 0,1 16,28 H16 A12,12 0 0,1 4,16</string>
+    <string name="mtrl_switch_thumb_path_morphing">M0,16 A11,11 0 0,1 11,5 H21 A11,11 0 0,1 21,27 H11 A11,11 0 0,1 0,16</string>
+    <string name="mtrl_switch_thumb_path_name">circle</string>
+    <string name="mtrl_switch_thumb_path_pressed">M2,16 A14,14 0 0,1 16,2 H16 A14,14 0 0,1 16,30 H16 A14,14 0 0,1 2,16</string>
+    <string name="mtrl_switch_thumb_path_unchecked">M8,16 A8,8 0 0,1 16,8 H16 A8,8 0 0,1 16,24 H16 A8,8 0 0,1 8,16</string>
+    <string name="mtrl_switch_track_decoration_path">M1,16 A15,15 0 0,1 16,1 H36 A15,15 0 0,1 36,31 H16 A15,15 0 0,1 1,16</string>
+    <string name="mtrl_switch_track_path">M0,16 A16,16 0 0,1 16,0 H36 A16,16 0 0,1 36,32 H16 A16,16 0 0,1 0,16</string>
+    <string name="mtrl_timepicker_cancel">Cancel</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="my_albums">My Albums</string>
+    <string name="my_artists">My Artists</string>
+    <string name="my_playlists">My Playlists</string>
+    <string name="my_tracks">My Tracks</string>
+    <string name="new_playlist">New</string>
+    <string name="new_releases">NEW RELEASES</string>
+    <string name="not_set">Not set</string>
+    <string name="password_toggle_content_description">Show password</string>
+    <string name="path_password_eye">M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z</string>
+    <string name="path_password_eye_mask_strike_through">M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_eye_mask_visible">M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_strike_through">M3.27,4.27 L19.74,20.74</string>
+    <string name="play_all">Play all</string>
+    <string name="play_folder">Play folder</string>
+    <string name="play_selection">Play</string>
+    <string name="playlist">Playlists</string>
+    <string name="playlist_deleted_message">Playlist deleted.</string>
+    <string name="playlist_qobuz">Playlists Qobuz</string>
+    <string name="playlist_renamed_message">Playlist renamed.</string>
+    <string name="playlists_menu">Playlists</string>
+    <string name="plug_in_requires_an_in_app_purchase">"This effect is provided by effects vendor Toneboosters (http://www.toneboosters.com) and requires an in-app purchase.
+
+Without purchase, the effect will only be applied for %1$d seconds at each playback.
+
+New device? Restoring purchases can take some time. To speed up this process, please open Android settings, Accounts, select your Google account and choose 'Sync now' in the menu."</string>
+    <string name="plug_in_requires_in_app_purchase_not_possible">"This effect is provided by effects vendor Toneboosters (http://www.toneboosters.com) and requires an in-app purchase (not possible in the demo version).
+
+Without purchase, the effect will only be applied for %1$d seconds at each playback."</string>
+    <string name="preference_copied">\"%1$s\" copied to clipboard.</string>
+    <string name="press_awards">PRESS AWARDS</string>
+    <string name="project_id">uapp-16fdc</string>
+    <string name="purchase">Purchase</string>
+    <string name="purchases">Purchases</string>
+    <string name="recentlyadded">Recently added</string>
+    <string name="recomendation">Discover</string>
+    <string name="remove_from_playlist">Remove from playlist</string>
+    <string name="rename_playlist_menu">Rename</string>
+    <string name="save_as_playlist">Save as playlist</string>
+    <string name="scanning">Scanning SD card...</string>
+    <string name="sdcard_title">SD card</string>
+    <string name="search">Search Qobuz</string>
+    <string name="search_hint">Search Music</string>
+    <string name="search_menu_title">Search</string>
+    <string name="search_settings_description">Artists, albums, and tracks</string>
+    <string name="search_title">Search</string>
+    <string name="searchbar_scrolling_view_behavior">com.google.android.material.search.SearchBar$ScrollingViewBehavior</string>
+    <string name="searchview_clear_text_content_description">Clear text</string>
+    <string name="searchview_navigation_content_description">Back</string>
+    <string name="select_path">Select storage location:</string>
+    <string name="shuffle_all">Shuffle all</string>
+    <string name="shuffle_all_albums">Shuffle all albums</string>
+    <string name="side_sheet_accessibility_pane_title">Side Sheet</string>
+    <string name="side_sheet_behavior">com.google.android.material.sidesheet.SideSheetBehavior</string>
+    <string name="sort_by">Sort by :</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="tb_equalizer_is_a_versatile_equalizer_with_a_wide_variety_of_filter_prototypes" formatted="false">"TB Equalizer is a versatile equalizer with a wide variety of filter prototypes and channel modes. Each of the 6 filter sections can be configured to run as low cut, low shelf, digital bell shape, analog bell shape, high shelf, notch and high cut filter with variable filter gain, frequency and quality. On top of these standard filter types, Pultec-style low and high shelf filters are supplied as well.
+
+Each filter section can also be configured to run in stereo, left only, right only, mid only, or side only. The overall equalizer curve can be morphed between 100% and -100% continuously.
+
+TB Equalizer has an integrated spectrum analyzer that can display overall power spectrum, left/right pan, and spatial width expressed as the ratio of side over mid signal.
+
+Long-tap an EQ handle for two seconds to turn the EQ off. Double-tap the controls at the bottom/top to enter a value manually.
+
+For using ToneBoosters VST plug-ins on your desktop, please visit http://www.toneboosters.com"</string>
+    <string name="tb_morphit_info">"Improve the quality of your headphones and simulate a wide variety of brands and models with Toneboosters Morphit Mobile. 
+
+All headphones have their own, characteristic sound and virtually every existing headphones introduce unwanted changes to the audio. TB Morphit helps to reduce these unwanted artifacts by improving the response of supported headphones. Moreover, it can simulate the sound of any of the other supported headphones. 
+
+Morphit is the result of a painstaking and meticulous measurement effort to capture the frequency response of headphones, and correcting them using scientifically-proven target curves. Our measurement methods are fully in spec according to ITU-T P.380 (2003). Read more about the importance of headphone correction in our blog post and our most recent scientific paper on this subject in the Journal of the Acoustical Society of America: http://asa.scitation.org/doi/10.1121/1.4984044 
+
+Usage:
+
+Select your current headphones from the 'Headphones type' list or something that matches closest. Then select the target headphones type you want to simulate.  There are a number of entries that can be used for 'correction only':
+
+ - Simulation of a generic studio headphones: use 'Studio Reference' 
+
+ - Simulation of a loudspeaker in a studio: use 'Harman AE/OE target', or 'IE target' 
+
+ - Simulation of a loudspeaker in a consumer environment: use 'Generic HiFi' 
+
+ - Optimisation for noisy environments: use 'Generic commute' 
+"</string>
+    <string name="this_plug_in_is_provided_by_effects_vendor_toneboosters_http_www_toneboosters_com_and_requires_an_in_app_purchase_not_possible">"This EQ is provided by effects vendor Toneboosters (http://www.toneboosters.com) and requires an in-app purchase (not possible in the demo version).
+
+Without purchase, EQ will only be applied for 60 seconds at each playback."</string>
+    <string name="this_plug_in_is_provided_by_effects_vendor_toneboosters_http_www_toneboosters_com_and_requires_an_in_app_purchase_without">"This EQ is provided by effects vendor Toneboosters (http://www.toneboosters.com) and requires an in-app purchase.
+
+Without purchase, the EQ will only be applied for 60 seconds at each playback.
+
+New device? Restoring purchases can take some time. To speed up this process, please open Android settings, Accounts, select your Google account and choose 'Sync now' in the menu."</string>
+    <string name="tidalLoginNote">Use your actual TIDAL credentials, not those from Facebook or Twitter!</string>
+    <string name="tidalNoMixes">You don’t have any Mixes yet, TIDAL will generate these based on your listening activity!</string>
+    <string name="tidal_no_hifi">Lossless audio requires a TIDAL HiFi subscription!</string>
+    <string name="toneboosters_eq">ToneBoosters EQ</string>
+    <string name="track_name">Track name</string>
+    <string name="tracks">Tracks</string>
+    <string name="unknown_album_name">Unknown album</string>
+    <string name="unknown_artist_name">Unknown artist</string>
+    <string name="update_time">Update Time</string>
+    <string name="v7_preference_off">OFF</string>
+    <string name="v7_preference_on">ON</string>
+    <string name="widget_initial_text">Touch to open player</string>
+    <string name="year_asc">Year (asc)</string>
+    <string name="year_desc">Year (desc)</string>
+</resources>

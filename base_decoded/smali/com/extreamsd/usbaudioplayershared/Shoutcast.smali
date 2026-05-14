@@ -1,0 +1,53 @@
+.class public Lcom/extreamsd/usbaudioplayershared/Shoutcast;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/extreamsd/usbaudioplayershared/Shoutcast$Data;
+    }
+.end annotation
+
+.annotation runtime Lorg/simpleframework/xml/Root;
+.end annotation
+
+
+# static fields
+.field private static final serialVersionUID:J = 0x1L
+
+
+# instance fields
+.field public data:Lcom/extreamsd/usbaudioplayershared/Shoutcast$Data;
+    .annotation runtime Lorg/simpleframework/xml/Element;
+        required = false
+    .end annotation
+.end field
+
+.field public statusCode:Ljava/lang/String;
+    .annotation runtime Lorg/simpleframework/xml/Element;
+    .end annotation
+.end field
+
+.field public statusText:Ljava/lang/String;
+    .annotation runtime Lorg/simpleframework/xml/Element;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

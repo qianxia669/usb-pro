@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScroll" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/tidalHomeParent" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:id="@id/customMixesForYou" layout="@layout/albums_preview" />
+            <include android:id="@id/radioStationsForYou" layout="@layout/albums_preview" />
+            <include android:id="@id/newReleasesForYou" layout="@layout/albums_preview" />
+            <include android:id="@id/newTracksInclude" layout="@layout/tracks_preview" />
+            <include android:id="@id/newTidalMasterAlbumsInclude" layout="@layout/albums_preview" />
+            <include android:id="@id/newTidalMasterPlayListsInclude" layout="@layout/albums_preview" />
+            <include android:id="@id/newAlbumsInclude" layout="@layout/albums_preview" />
+            <include android:id="@id/newPlayListsInclude" layout="@layout/albums_preview" />
+            <include android:id="@id/staffPicksNewTracksInclude" layout="@layout/tracks_preview" />
+            <include android:id="@id/staffPicksNewAlbumsInclude" layout="@layout/albums_preview" />
+            <include android:id="@id/staffPicksNewPlayListsInclude" layout="@layout/albums_preview" />
+            <include android:id="@id/topTracksInclude" layout="@layout/tracks_preview" />
+            <include android:id="@id/topAlbumsInclude" layout="@layout/albums_preview" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

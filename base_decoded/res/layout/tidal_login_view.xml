@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/scrollView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:fadeScrollbars="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/tidalLoginTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="32.0dip" android:text="" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <Button android:id="@id/loginButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Login to TIDAL" android:layout_below="@id/tidalLoginTextView" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        <TextView android:id="@id/tidalLoginTextView2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="32.0dip" android:text="@string/TidalLoginFacebook" android:layout_below="@id/loginButton" android:layout_centerHorizontal="true" />
+        <Button android:id="@id/loginButton2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/LoginTidalFacebook" android:layout_below="@id/tidalLoginTextView2" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</ScrollView>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.SearchView android:theme="@style/ThemeOverlay.SearchView" android:enabled="true" android:id="@id/searchView" android:background="@drawable/white_rounded_corners" android:padding="8.0dip" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_alignParentTop="true" android:iconifiedByDefault="false" app:iconifiedByDefault="false" app:searchIcon="@null" app:showAsAction="always|collapseActionView" />
+    <androidx.core.widget.NestedScrollView android:id="@id/nestedScrollView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true" android:layout_below="@id/searchView">
+        <LinearLayout android:orientation="vertical" android:id="@id/tidalExploreParent" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:id="@id/genresInclude" layout="@layout/genres_preview" />
+            <include android:id="@id/moodsInclude" layout="@layout/genres_preview" />
+            <include android:id="@id/tidalRisingTracksInclude" layout="@layout/tracks_preview" />
+            <include android:id="@id/tidalRisingAlbumsInclude" layout="@layout/albums_preview" />
+            <include android:id="@id/tidalDiscoveryTracksInclude" layout="@layout/tracks_preview" />
+            <include android:id="@id/tidalDiscoveryAlbumsInclude" layout="@layout/albums_preview" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

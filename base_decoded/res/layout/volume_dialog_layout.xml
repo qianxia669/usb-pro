@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="6.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.extreamsd.usbaudioplayershared.TopGfxView android:id="@id/topCanvas" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_alignParentTop="true" />
+        <RelativeLayout android:id="@id/seekbar_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/topCanvas">
+            <TextView android:textSize="30.0sp" android:id="@id/minus" android:paddingLeft="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="-" android:layout_alignParentLeft="true" />
+            <SeekBar android:id="@id/seekBar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:max="1000" android:minHeight="32.0dip" android:layout_toLeftOf="@id/plus" android:layout_toRightOf="@id/minus" android:layout_centerVertical="true" android:thumbTint="@color/white" />
+            <TextView android:textSize="30.0sp" android:id="@id/plus" android:paddingRight="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <TextView android:id="@id/volume_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Software volume" android:layout_below="@id/seekbar_layout" android:layout_centerHorizontal="true" />
+        <TableLayout android:paddingLeft="8.0dip" android:paddingTop="5.0dip" android:paddingRight="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:stretchColumns="*" android:layout_below="@id/volume_label">
+            <TableRow>
+                <Button android:id="@id/eq_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EQ" android:textAllCaps="false" android:backgroundTint="@color/transparent" />
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/eqSwitch" android:paddingLeft="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <Button android:id="@id/parm_eq_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ParametricEQ" android:textAllCaps="false" android:backgroundTint="@android:color/transparent" />
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/parmEqSwitch" android:paddingLeft="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow>
+                <Button android:id="@id/morphit_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MorphIt" android:textAllCaps="false" android:backgroundTint="@android:color/transparent" />
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/morphit_switch" android:paddingLeft="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <Button android:id="@id/balance_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/Balance" android:textAllCaps="false" android:backgroundTint="@android:color/transparent" />
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/balance_switch" android:paddingLeft="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow>
+                <Button android:id="@id/crossfeed_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/CrossFeed" android:textAllCaps="false" android:backgroundTint="@android:color/transparent" />
+                <androidx.appcompat.widget.SwitchCompat android:layout_gravity="center" android:id="@id/crossfeed_switch" android:paddingLeft="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <Button android:id="@id/hardware_volume_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/HardwareVolumeShort" android:textAllCaps="false" android:backgroundTint="@android:color/transparent" />
+            </TableRow>
+            <TableRow>
+                <Button android:id="@id/bitperfect_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/BitPerfect2" android:textAllCaps="false" android:backgroundTint="@android:color/transparent" />
+            </TableRow>
+        </TableLayout>
+    </RelativeLayout>
+</ScrollView>

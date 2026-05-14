@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/scrollView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:fadeScrollbars="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.cardview.widget.CardView android:id="@id/volume_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="106.0dip" android:layout_margin="8.0dip" android:layout_weight="1.0" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/volumeImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@null" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/volumeImageView">
+                        <RelativeLayout android:id="@id/seekbar_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="30.0sp" android:id="@id/minus" android:paddingLeft="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="-" android:layout_alignParentLeft="true" />
+                            <com.extreamsd.usbaudioplayershared.TopGfxView android:id="@id/topCanvas" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_toLeftOf="@id/plus" android:layout_toRightOf="@id/minus" android:layout_alignParentTop="true" android:layout_centerVertical="true" />
+                            <TextView android:textSize="30.0sp" android:id="@id/plus" android:paddingRight="10.0dip" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" android:layout_alignParentRight="true" />
+                        </RelativeLayout>
+                        <SeekBar android:id="@id/seekBar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:max="1000" android:minHeight="32.0dip" android:thumbTint="@color/white" />
+                        <TextView android:gravity="center_horizontal" android:id="@id/volume_label" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Software volume" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+        <androidx.gridlayout.widget.GridLayout android:id="@id/gridLayout" android:layout_width="fill_parent" android:layout_height="fill_parent" app:columnCount="2">
+            <androidx.cardview.widget.CardView android:id="@id/eq_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="76.0dip" android:layout_margin="8.0dip" android:transitionName="EQTransition" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip" app:layout_columnWeight="1.0">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/eqImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@null" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/eqImageView">
+                        <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/eq_button" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="EQ" android:textAllCaps="false" />
+                        <androidx.appcompat.widget.SwitchCompat android:id="@id/eqSwitch" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:id="@id/parm_eq_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="76.0dip" android:layout_margin="8.0dip" android:transitionName="TBEQTransition" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip" app:layout_columnWeight="1.0">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/parmeqImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/parmeq" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/parmeqImageView">
+                        <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/parm_eq_button" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/ParametricEQ" android:textAllCaps="false" />
+                        <androidx.appcompat.widget.SwitchCompat android:id="@id/parmEqSwitch" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:id="@id/morphit_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="76.0dip" android:layout_margin="8.0dip" android:transitionName="MorphItTransition" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip" app:layout_columnWeight="1.0">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/morphItImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@null" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/morphItImageView">
+                        <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/morphit_button" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="MorphIt" android:textAllCaps="false" />
+                        <androidx.appcompat.widget.SwitchCompat android:id="@id/morphit_switch" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:id="@id/bitperfect_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="76.0dip" android:layout_margin="8.0dip" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip" app:layout_columnWeight="1.0">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/bitperfectImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@null" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/white" android:gravity="center" android:id="@id/bitperfect_button" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/BitPerfect2" android:layout_toRightOf="@id/bitperfectImageView" android:layout_centerHorizontal="true" android:textAllCaps="false" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:id="@id/balance_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="76.0dip" android:layout_margin="8.0dip" android:transitionName="BalanceTransition" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip" app:layout_columnWeight="1.0">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/balanceImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@null" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/balanceImageView">
+                        <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/balance_button" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/Balance" android:textAllCaps="false" />
+                        <androidx.appcompat.widget.SwitchCompat android:id="@id/balance_switch" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:id="@id/hardwareVolume_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="76.0dip" android:layout_margin="8.0dip" android:transitionName="HardwareVolumeTransition" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip" app:layout_columnWeight="1.0">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/hardwareVolumeImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@null" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/white" android:gravity="center" android:id="@id/hardwareVolume_button" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/HardwareVolumeShort" android:layout_toRightOf="@id/hardwareVolumeImageView" android:layout_centerHorizontal="true" android:textAllCaps="false" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:id="@id/crossfeed_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="76.0dip" android:layout_margin="8.0dip" android:transitionName="CrossfeedTransition" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip" app:layout_columnWeight="1.0">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/crossfeedImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/crossfeed" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/crossfeedImageView">
+                        <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/crossfeed_button" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/CrossFeed" android:textAllCaps="false" />
+                        <androidx.appcompat.widget.SwitchCompat android:id="@id/crossfeed_switch" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:id="@id/bluetooth_cardview" android:padding="16.0dip" android:layout_width="0.0dip" android:layout_height="76.0dip" android:layout_margin="8.0dip" android:transitionName="BluetoothTransition" app:cardCornerRadius="8.0dip" app:cardElevation="8.0dip" app:layout_columnWeight="1.0">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:id="@id/bluetoothImageView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@null" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+                    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="4.0dip" android:layout_toRightOf="@id/bluetoothImageView">
+                        <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/bluetoothText1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAllCaps="false" />
+                        <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/bluetoothText2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/bluetoothText1" android:textAllCaps="false" />
+                        <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/white" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/bluetoothText3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/bluetoothText2" android:textAllCaps="false" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+        </androidx.gridlayout.widget.GridLayout>
+    </LinearLayout>
+</ScrollView>

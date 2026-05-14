@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@null" android:id="@id/action_qobuz_account" android:title="@string/Account" app:showAsAction="ifRoom" />
+    <item android:icon="@null" android:id="@id/action_qobuz_quality" android:title="@string/Quality" app:showAsAction="ifRoom" />
+    <item android:id="@id/action_qobuz_genres" android:title="@string/genres" app:showAsAction="never" />
+</menu>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:transitionName="TBEQTransition"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.extreamsd.usbaudioplayershared.TB_EQViewer android:id="@id/tbEqCanvas" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/outputLevelLayout" android:background="@color/black13" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <TextView android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/OutputLevel" />
+        <EditText android:id="@id/outputLevelEditText" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:background="@color/black13" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/tbEqCanvas" android:layout_alignParentBottom="true" />
+</RelativeLayout>
